@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T19:33:22+00:00",
-  "generated_at_unix": 1797708802,
+  "generated_at": "2026-12-19T22:49:00+00:00",
+  "generated_at_unix": 1797720540,
   "location": {
     "name": "Neue Donau Wien",
     "lat": 48.2183,
@@ -340,11 +340,11 @@
     },
     {
       "time": "2026-12-19T20:00",
-      "wind_kn": 3.0,
-      "wind_deg": 157.0,
+      "wind_kn": 3.3,
+      "wind_deg": 163.0,
       "wind_compass": "SSO",
       "wind_gust_kn": 8.7,
-      "temp_c": 9.1,
+      "temp_c": 9.2,
       "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
@@ -352,15 +352,15 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 1.2
+      "spread_kn": 1.5
     },
     {
       "time": "2026-12-19T21:00",
-      "wind_kn": 3.0,
-      "wind_deg": 105.0,
+      "wind_kn": 2.8,
+      "wind_deg": 115.0,
       "wind_compass": "OSO",
-      "wind_gust_kn": 4.9,
-      "temp_c": 8.0,
+      "wind_gust_kn": 5.4,
+      "temp_c": 8.1,
       "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
@@ -368,14 +368,14 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 1.8
+      "spread_kn": 1.6
     },
     {
       "time": "2026-12-19T22:00",
-      "wind_kn": 2.1,
-      "wind_deg": 95.0,
+      "wind_kn": 2.5,
+      "wind_deg": 90.0,
       "wind_compass": "O",
-      "wind_gust_kn": 5.2,
+      "wind_gust_kn": 5.1,
       "temp_c": 7.1,
       "rating": "ZU SCHWACH",
       "sources": [
@@ -384,15 +384,15 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 1.1
+      "spread_kn": 1.5
     },
     {
       "time": "2026-12-19T23:00",
       "wind_kn": 1.4,
-      "wind_deg": 45.0,
-      "wind_compass": "NO",
-      "wind_gust_kn": 3.7,
-      "temp_c": 6.6,
+      "wind_deg": 82.0,
+      "wind_compass": "O",
+      "wind_gust_kn": 4.5,
+      "temp_c": 6.3,
       "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
@@ -404,11 +404,11 @@
     },
     {
       "time": "2026-12-20T00:00",
-      "wind_kn": 2.3,
-      "wind_deg": 48.0,
+      "wind_kn": 2.8,
+      "wind_deg": 51.0,
       "wind_compass": "NO",
-      "wind_gust_kn": 4.5,
-      "temp_c": 5.9,
+      "wind_gust_kn": 5.1,
+      "temp_c": 5.7,
       "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
@@ -416,14 +416,14 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 0.2
+      "spread_kn": 0.3
     },
     {
       "time": "2026-12-20T01:00",
-      "wind_kn": 1.4,
-      "wind_deg": 16.0,
+      "wind_kn": 1.0,
+      "wind_deg": 22.0,
       "wind_compass": "NNO",
-      "wind_gust_kn": 3.9,
+      "wind_gust_kn": 4.7,
       "temp_c": 5.5,
       "rating": "ZU SCHWACH",
       "sources": [
@@ -432,15 +432,15 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 0.9
+      "spread_kn": 1.3
     },
     {
       "time": "2026-12-20T02:00",
       "wind_kn": 2.0,
-      "wind_deg": 349.0,
-      "wind_compass": "N",
-      "wind_gust_kn": 4.7,
-      "temp_c": 4.6,
+      "wind_deg": 343.0,
+      "wind_compass": "NNW",
+      "wind_gust_kn": 4.5,
+      "temp_c": 4.4,
       "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
@@ -452,747 +452,11 @@
     },
     {
       "time": "2026-12-20T03:00",
-      "wind_kn": 1.0,
-      "wind_deg": 281.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 2.9,
-      "temp_c": 4.4,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 0.6
-    },
-    {
-      "time": "2026-12-20T04:00",
-      "wind_kn": 1.5,
-      "wind_deg": 50.0,
-      "wind_compass": "NO",
-      "wind_gust_kn": 2.5,
-      "temp_c": 3.9,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 0.9
-    },
-    {
-      "time": "2026-12-20T05:00",
-      "wind_kn": 0.4,
-      "wind_deg": 27.0,
-      "wind_compass": "NNO",
-      "wind_gust_kn": 2.5,
-      "temp_c": 4.3,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 1.6
-    },
-    {
-      "time": "2026-12-20T06:00",
-      "wind_kn": 2.1,
-      "wind_deg": 158.0,
-      "wind_compass": "SSO",
-      "wind_gust_kn": 3.1,
-      "temp_c": 5.1,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 0.3
-    },
-    {
-      "time": "2026-12-20T07:00",
-      "wind_kn": 4.0,
-      "wind_deg": 141.0,
-      "wind_compass": "SO",
-      "wind_gust_kn": 7.2,
-      "temp_c": 6.7,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 5.5
-    },
-    {
-      "time": "2026-12-20T08:00",
-      "wind_kn": 6.2,
-      "wind_deg": 148.0,
-      "wind_compass": "SSO",
-      "wind_gust_kn": 13.0,
-      "temp_c": 8.3,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 9.2
-    },
-    {
-      "time": "2026-12-20T09:00",
-      "wind_kn": 8.4,
-      "wind_deg": 157.0,
-      "wind_compass": "SSO",
-      "wind_gust_kn": 14.6,
-      "temp_c": 9.9,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 10.4
-    },
-    {
-      "time": "2026-12-20T10:00",
-      "wind_kn": 10.9,
-      "wind_deg": 161.0,
-      "wind_compass": "SSO",
-      "wind_gust_kn": 20.0,
-      "temp_c": 10.8,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.8
-    },
-    {
-      "time": "2026-12-20T11:00",
-      "wind_kn": 12.0,
-      "wind_deg": 160.0,
-      "wind_compass": "SSO",
-      "wind_gust_kn": 23.1,
-      "temp_c": 11.7,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 2.8
-    },
-    {
-      "time": "2026-12-20T12:00",
-      "wind_kn": 11.5,
-      "wind_deg": 164.0,
-      "wind_compass": "SSO",
-      "wind_gust_kn": 22.2,
-      "temp_c": 13.1,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 2.8
-    },
-    {
-      "time": "2026-12-20T13:00",
-      "wind_kn": 13.5,
-      "wind_deg": 168.0,
-      "wind_compass": "SSO",
-      "wind_gust_kn": 25.7,
-      "temp_c": 13.7,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 1.5
-    },
-    {
-      "time": "2026-12-20T14:00",
-      "wind_kn": 13.9,
-      "wind_deg": 169.0,
-      "wind_compass": "S",
-      "wind_gust_kn": 25.7,
-      "temp_c": 13.7,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 0.3
-    },
-    {
-      "time": "2026-12-20T15:00",
-      "wind_kn": 11.7,
-      "wind_deg": 169.0,
-      "wind_compass": "S",
-      "wind_gust_kn": 26.6,
-      "temp_c": 13.8,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 3.4
-    },
-    {
-      "time": "2026-12-20T16:00",
-      "wind_kn": 8.3,
-      "wind_deg": 164.0,
-      "wind_compass": "SSO",
-      "wind_gust_kn": 20.6,
-      "temp_c": 13.4,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 7.1
-    },
-    {
-      "time": "2026-12-20T17:00",
-      "wind_kn": 11.6,
-      "wind_deg": 151.0,
-      "wind_compass": "SSO",
-      "wind_gust_kn": 26.2,
-      "temp_c": 13.9,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.3
-    },
-    {
-      "time": "2026-12-20T18:00",
-      "wind_kn": 10.8,
-      "wind_deg": 167.0,
-      "wind_compass": "SSO",
-      "wind_gust_kn": 20.2,
-      "temp_c": 13.6,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.3
-    },
-    {
-      "time": "2026-12-20T19:00",
-      "wind_kn": 8.9,
-      "wind_deg": 164.0,
-      "wind_compass": "SSO",
-      "wind_gust_kn": 19.4,
-      "temp_c": 13.3,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 5.7
-    },
-    {
-      "time": "2026-12-20T20:00",
-      "wind_kn": 8.5,
-      "wind_deg": 159.0,
-      "wind_compass": "SSO",
-      "wind_gust_kn": 16.2,
-      "temp_c": 12.6,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 5.3
-    },
-    {
-      "time": "2026-12-20T21:00",
-      "wind_kn": 5.6,
-      "wind_deg": 178.0,
-      "wind_compass": "S",
-      "wind_gust_kn": 14.7,
-      "temp_c": 12.0,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 8.1
-    },
-    {
-      "time": "2026-12-20T22:00",
-      "wind_kn": 2.8,
-      "wind_deg": 350.0,
-      "wind_compass": "N",
-      "wind_gust_kn": 7.7,
-      "temp_c": 10.3,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 11.3
-    },
-    {
-      "time": "2026-12-20T23:00",
-      "wind_kn": 2.9,
-      "wind_deg": 4.0,
-      "wind_compass": "N",
-      "wind_gust_kn": 7.4,
-      "temp_c": 9.1,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 7.6
-    },
-    {
-      "time": "2026-12-21T00:00",
-      "wind_kn": 2.7,
-      "wind_deg": 360.0,
-      "wind_compass": "N",
-      "wind_gust_kn": 4.9,
-      "temp_c": 8.8,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 1.3
-    },
-    {
-      "time": "2026-12-21T01:00",
-      "wind_kn": 2.0,
-      "wind_deg": 349.0,
-      "wind_compass": "N",
-      "wind_gust_kn": 4.7,
-      "temp_c": 8.5,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.2
-    },
-    {
-      "time": "2026-12-21T02:00",
-      "wind_kn": 2.1,
-      "wind_deg": 338.0,
+      "wind_kn": 1.7,
+      "wind_deg": 339.0,
       "wind_compass": "NNW",
-      "wind_gust_kn": 3.9,
-      "temp_c": 8.5,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 5.5
-    },
-    {
-      "time": "2026-12-21T03:00",
-      "wind_kn": 2.5,
-      "wind_deg": 315.0,
-      "wind_compass": "NW",
-      "wind_gust_kn": 4.7,
-      "temp_c": 8.4,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.8
-    },
-    {
-      "time": "2026-12-21T04:00",
-      "wind_kn": 2.7,
-      "wind_deg": 330.0,
-      "wind_compass": "NNW",
-      "wind_gust_kn": 5.1,
-      "temp_c": 8.2,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.4
-    },
-    {
-      "time": "2026-12-21T05:00",
-      "wind_kn": 2.7,
-      "wind_deg": 315.0,
-      "wind_compass": "NW",
-      "wind_gust_kn": 5.2,
-      "temp_c": 8.2,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 5.6
-    },
-    {
-      "time": "2026-12-21T06:00",
-      "wind_kn": 3.1,
-      "wind_deg": 288.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 6.2,
-      "temp_c": 8.2,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 6.7
-    },
-    {
-      "time": "2026-12-21T07:00",
-      "wind_kn": 3.2,
-      "wind_deg": 281.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 6.2,
-      "temp_c": 8.0,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.5
-    },
-    {
-      "time": "2026-12-21T08:00",
-      "wind_kn": 4.5,
-      "wind_deg": 275.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 8.2,
-      "temp_c": 7.9,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 2.1
-    },
-    {
-      "time": "2026-12-21T09:00",
-      "wind_kn": 2.7,
-      "wind_deg": 291.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 8.2,
-      "temp_c": 7.9,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 2.6
-    },
-    {
-      "time": "2026-12-21T10:00",
-      "wind_kn": 4.5,
-      "wind_deg": 272.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 8.2,
-      "temp_c": 8.1,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 0.0
-    },
-    {
-      "time": "2026-12-21T11:00",
-      "wind_kn": 5.1,
-      "wind_deg": 293.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 10.9,
-      "temp_c": 8.2,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 0.7
-    },
-    {
-      "time": "2026-12-21T12:00",
-      "wind_kn": 3.5,
-      "wind_deg": 261.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 8.2,
-      "temp_c": 8.3,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 2.8
-    },
-    {
-      "time": "2026-12-21T13:00",
-      "wind_kn": 3.9,
-      "wind_deg": 276.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 8.0,
-      "temp_c": 8.1,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 2.5
-    },
-    {
-      "time": "2026-12-21T14:00",
-      "wind_kn": 5.1,
-      "wind_deg": 295.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 9.1,
-      "temp_c": 8.2,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 0.2
-    },
-    {
-      "time": "2026-12-21T15:00",
-      "wind_kn": 4.3,
-      "wind_deg": 294.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 9.1,
-      "temp_c": 8.2,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 2.2
-    },
-    {
-      "time": "2026-12-21T16:00",
-      "wind_kn": 3.2,
-      "wind_deg": 281.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 8.0,
-      "temp_c": 8.0,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 1.2
-    },
-    {
-      "time": "2026-12-21T17:00",
-      "wind_kn": 4.9,
-      "wind_deg": 280.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 9.7,
-      "temp_c": 7.8,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 0.6
-    },
-    {
-      "time": "2026-12-21T18:00",
-      "wind_kn": 4.6,
-      "wind_deg": 286.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 10.9,
-      "temp_c": 7.6,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 1.8
-    },
-    {
-      "time": "2026-12-21T19:00",
-      "wind_kn": 4.2,
-      "wind_deg": 286.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 11.1,
-      "temp_c": 7.3,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 2.2
-    },
-    {
-      "time": "2026-12-21T20:00",
-      "wind_kn": 3.9,
-      "wind_deg": 297.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 9.3,
-      "temp_c": 7.0,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 3.5
-    },
-    {
-      "time": "2026-12-21T21:00",
-      "wind_kn": 4.5,
-      "wind_deg": 295.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 10.3,
-      "temp_c": 6.7,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 2.8
-    },
-    {
-      "time": "2026-12-21T22:00",
-      "wind_kn": 5.2,
-      "wind_deg": 292.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 12.4,
-      "temp_c": 6.6,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 1.6
-    },
-    {
-      "time": "2026-12-21T23:00",
-      "wind_kn": 5.4,
-      "wind_deg": 296.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 13.2,
-      "temp_c": 6.7,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 0.6
-    },
-    {
-      "time": "2026-12-22T00:00",
-      "wind_kn": 5.7,
-      "wind_deg": 292.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 13.4,
-      "temp_c": 6.6,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 0.4
-    },
-    {
-      "time": "2026-12-22T01:00",
-      "wind_kn": 5.7,
-      "wind_deg": 297.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 13.2,
-      "temp_c": 6.6,
+      "wind_gust_kn": 3.5,
+      "temp_c": 4.2,
       "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
@@ -1203,13 +467,45 @@
       "spread_kn": 0.1
     },
     {
-      "time": "2026-12-22T02:00",
-      "wind_kn": 6.0,
-      "wind_deg": 299.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 14.0,
-      "temp_c": 6.4,
-      "rating": "GUT",
+      "time": "2026-12-20T04:00",
+      "wind_kn": 1.1,
+      "wind_deg": 149.0,
+      "wind_compass": "SSO",
+      "wind_gust_kn": 2.9,
+      "temp_c": 3.8,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.3
+    },
+    {
+      "time": "2026-12-20T05:00",
+      "wind_kn": 1.2,
+      "wind_deg": 39.0,
+      "wind_compass": "NO",
+      "wind_gust_kn": 2.3,
+      "temp_c": 3.4,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.8
+    },
+    {
+      "time": "2026-12-20T06:00",
+      "wind_kn": 0.9,
+      "wind_deg": 27.0,
+      "wind_compass": "NNO",
+      "wind_gust_kn": 2.3,
+      "temp_c": 4.2,
+      "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-icon_seamless",
@@ -1219,108 +515,12 @@
       "spread_kn": 0.9
     },
     {
-      "time": "2026-12-22T03:00",
-      "wind_kn": 6.4,
-      "wind_deg": 299.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 15.0,
-      "temp_c": 6.3,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 0.7
-    },
-    {
-      "time": "2026-12-22T04:00",
-      "wind_kn": 7.1,
-      "wind_deg": 296.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 16.5,
-      "temp_c": 6.2,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 2.2
-    },
-    {
-      "time": "2026-12-22T05:00",
-      "wind_kn": 7.0,
-      "wind_deg": 294.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 16.7,
-      "temp_c": 6.4,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 2.0
-    },
-    {
-      "time": "2026-12-22T06:00",
-      "wind_kn": 7.0,
-      "wind_deg": 297.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 16.5,
-      "temp_c": 6.3,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 2.6
-    },
-    {
-      "time": "2026-12-22T07:00",
-      "wind_kn": 6.8,
-      "wind_deg": 294.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 16.5,
-      "temp_c": 6.1,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 2.9
-    },
-    {
-      "time": "2026-12-22T08:00",
-      "wind_kn": 6.3,
-      "wind_deg": 296.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 15.9,
-      "temp_c": 6.1,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 3.1
-    },
-    {
-      "time": "2026-12-22T09:00",
-      "wind_kn": 5.6,
-      "wind_deg": 295.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 14.6,
-      "temp_c": 6.3,
+      "time": "2026-12-20T07:00",
+      "wind_kn": 1.1,
+      "wind_deg": 31.0,
+      "wind_compass": "NNO",
+      "wind_gust_kn": 3.1,
+      "temp_c": 5.0,
       "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
@@ -1328,47 +528,15 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 2.8
+      "spread_kn": 8.4
     },
     {
-      "time": "2026-12-22T10:00",
-      "wind_kn": 5.2,
-      "wind_deg": 290.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 13.0,
-      "temp_c": 6.7,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 2.9
-    },
-    {
-      "time": "2026-12-22T11:00",
-      "wind_kn": 4.7,
-      "wind_deg": 287.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 12.2,
-      "temp_c": 7.0,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 3.7
-    },
-    {
-      "time": "2026-12-22T12:00",
+      "time": "2026-12-20T08:00",
       "wind_kn": 4.9,
-      "wind_deg": 293.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 11.5,
-      "temp_c": 7.5,
+      "wind_deg": 157.0,
+      "wind_compass": "SSO",
+      "wind_gust_kn": 8.7,
+      "temp_c": 7.7,
       "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
@@ -1376,16 +544,64 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 2.7
+      "spread_kn": 10.5
     },
     {
-      "time": "2026-12-22T13:00",
-      "wind_kn": 4.4,
-      "wind_deg": 291.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 11.5,
-      "temp_c": 8.0,
-      "rating": "ZU SCHWACH",
+      "time": "2026-12-20T09:00",
+      "wind_kn": 9.5,
+      "wind_deg": 160.0,
+      "wind_compass": "SSO",
+      "wind_gust_kn": 16.9,
+      "temp_c": 9.8,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 9.3
+    },
+    {
+      "time": "2026-12-20T10:00",
+      "wind_kn": 10.3,
+      "wind_deg": 161.0,
+      "wind_compass": "SSO",
+      "wind_gust_kn": 20.2,
+      "temp_c": 10.7,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 5.4
+    },
+    {
+      "time": "2026-12-20T11:00",
+      "wind_kn": 13.1,
+      "wind_deg": 162.0,
+      "wind_compass": "SSO",
+      "wind_gust_kn": 24.9,
+      "temp_c": 11.5,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.7
+    },
+    {
+      "time": "2026-12-20T12:00",
+      "wind_kn": 12.2,
+      "wind_deg": 166.0,
+      "wind_compass": "SSO",
+      "wind_gust_kn": 24.1,
+      "temp_c": 12.3,
+      "rating": "GUT",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-icon_seamless",
@@ -1395,12 +611,140 @@
       "spread_kn": 2.1
     },
     {
-      "time": "2026-12-22T14:00",
-      "wind_kn": 4.4,
-      "wind_deg": 293.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 11.3,
-      "temp_c": 8.2,
+      "time": "2026-12-20T13:00",
+      "wind_kn": 12.5,
+      "wind_deg": 167.0,
+      "wind_compass": "SSO",
+      "wind_gust_kn": 24.7,
+      "temp_c": 12.9,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.5
+    },
+    {
+      "time": "2026-12-20T14:00",
+      "wind_kn": 12.6,
+      "wind_deg": 172.0,
+      "wind_compass": "S",
+      "wind_gust_kn": 25.5,
+      "temp_c": 13.6,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.6
+    },
+    {
+      "time": "2026-12-20T15:00",
+      "wind_kn": 11.6,
+      "wind_deg": 166.0,
+      "wind_compass": "SSO",
+      "wind_gust_kn": 22.5,
+      "temp_c": 13.7,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 3.5
+    },
+    {
+      "time": "2026-12-20T16:00",
+      "wind_kn": 11.9,
+      "wind_deg": 159.0,
+      "wind_compass": "SSO",
+      "wind_gust_kn": 22.0,
+      "temp_c": 13.8,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 3.5
+    },
+    {
+      "time": "2026-12-20T17:00",
+      "wind_kn": 11.7,
+      "wind_deg": 144.0,
+      "wind_compass": "SO",
+      "wind_gust_kn": 22.4,
+      "temp_c": 13.7,
+      "rating": "PERFEKT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 4.2
+    },
+    {
+      "time": "2026-12-20T18:00",
+      "wind_kn": 10.0,
+      "wind_deg": 151.0,
+      "wind_compass": "SSO",
+      "wind_gust_kn": 22.0,
+      "temp_c": 13.5,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 5.1
+    },
+    {
+      "time": "2026-12-20T19:00",
+      "wind_kn": 9.0,
+      "wind_deg": 150.0,
+      "wind_compass": "SSO",
+      "wind_gust_kn": 17.5,
+      "temp_c": 12.9,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 5.6
+    },
+    {
+      "time": "2026-12-20T20:00",
+      "wind_kn": 9.8,
+      "wind_deg": 157.0,
+      "wind_compass": "SSO",
+      "wind_gust_kn": 18.7,
+      "temp_c": 12.5,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 4.0
+    },
+    {
+      "time": "2026-12-20T21:00",
+      "wind_kn": 3.7,
+      "wind_deg": 245.0,
+      "wind_compass": "WSW",
+      "wind_gust_kn": 17.5,
+      "temp_c": 12.0,
       "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
@@ -1408,15 +752,303 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 1.4
+      "spread_kn": 10.0
     },
     {
-      "time": "2026-12-22T15:00",
-      "wind_kn": 3.4,
-      "wind_deg": 294.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 10.5,
+      "time": "2026-12-20T22:00",
+      "wind_kn": 2.5,
+      "wind_deg": 337.0,
+      "wind_compass": "NNW",
+      "wind_gust_kn": 7.2,
+      "temp_c": 9.5,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 11.6
+    },
+    {
+      "time": "2026-12-20T23:00",
+      "wind_kn": 2.3,
+      "wind_deg": 340.0,
+      "wind_compass": "NNW",
+      "wind_gust_kn": 4.5,
+      "temp_c": 8.9,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 8.2
+    },
+    {
+      "time": "2026-12-21T00:00",
+      "wind_kn": 2.3,
+      "wind_deg": 318.0,
+      "wind_compass": "NW",
+      "wind_gust_kn": 4.7,
+      "temp_c": 8.9,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.7
+    },
+    {
+      "time": "2026-12-21T01:00",
+      "wind_kn": 2.2,
+      "wind_deg": 304.0,
+      "wind_compass": "NW",
+      "wind_gust_kn": 4.8,
+      "temp_c": 8.5,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 4.0
+    },
+    {
+      "time": "2026-12-21T02:00",
+      "wind_kn": 1.7,
+      "wind_deg": 323.0,
+      "wind_compass": "NW",
+      "wind_gust_kn": 4.2,
       "temp_c": 8.1,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 5.9
+    },
+    {
+      "time": "2026-12-21T03:00",
+      "wind_kn": 2.3,
+      "wind_deg": 312.0,
+      "wind_compass": "NW",
+      "wind_gust_kn": 4.3,
+      "temp_c": 8.0,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 5.0
+    },
+    {
+      "time": "2026-12-21T04:00",
+      "wind_kn": 2.5,
+      "wind_deg": 302.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 4.9,
+      "temp_c": 7.8,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 4.6
+    },
+    {
+      "time": "2026-12-21T05:00",
+      "wind_kn": 3.0,
+      "wind_deg": 302.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 5.6,
+      "temp_c": 7.7,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 5.3
+    },
+    {
+      "time": "2026-12-21T06:00",
+      "wind_kn": 3.4,
+      "wind_deg": 283.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 6.2,
+      "temp_c": 7.8,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 6.4
+    },
+    {
+      "time": "2026-12-21T07:00",
+      "wind_kn": 3.3,
+      "wind_deg": 267.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 6.0,
+      "temp_c": 7.7,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 4.4
+    },
+    {
+      "time": "2026-12-21T08:00",
+      "wind_kn": 2.7,
+      "wind_deg": 278.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 6.4,
+      "temp_c": 7.6,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 3.9
+    },
+    {
+      "time": "2026-12-21T09:00",
+      "wind_kn": 2.2,
+      "wind_deg": 285.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 4.7,
+      "temp_c": 7.9,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 3.1
+    },
+    {
+      "time": "2026-12-21T10:00",
+      "wind_kn": 4.6,
+      "wind_deg": 282.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 9.3,
+      "temp_c": 7.8,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.1
+    },
+    {
+      "time": "2026-12-21T11:00",
+      "wind_kn": 5.7,
+      "wind_deg": 278.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 10.5,
+      "temp_c": 7.9,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.1
+    },
+    {
+      "time": "2026-12-21T12:00",
+      "wind_kn": 4.6,
+      "wind_deg": 285.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 10.9,
+      "temp_c": 8.1,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.7
+    },
+    {
+      "time": "2026-12-21T13:00",
+      "wind_kn": 4.2,
+      "wind_deg": 286.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 9.7,
+      "temp_c": 8.4,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.2
+    },
+    {
+      "time": "2026-12-21T14:00",
+      "wind_kn": 3.9,
+      "wind_deg": 288.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 8.0,
+      "temp_c": 8.5,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.0
+    },
+    {
+      "time": "2026-12-21T15:00",
+      "wind_kn": 3.9,
+      "wind_deg": 297.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 8.0,
+      "temp_c": 8.4,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.6
+    },
+    {
+      "time": "2026-12-21T16:00",
+      "wind_kn": 4.2,
+      "wind_deg": 292.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 7.8,
+      "temp_c": 8.3,
       "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
@@ -1427,11 +1059,43 @@
       "spread_kn": 0.2
     },
     {
-      "time": "2026-12-22T16:00",
-      "wind_kn": 2.1,
-      "wind_deg": 292.0,
+      "time": "2026-12-21T17:00",
+      "wind_kn": 3.9,
+      "wind_deg": 288.0,
       "wind_compass": "WNW",
       "wind_gust_kn": 7.8,
+      "temp_c": 8.0,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.6
+    },
+    {
+      "time": "2026-12-21T18:00",
+      "wind_kn": 4.3,
+      "wind_deg": 294.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 8.4,
+      "temp_c": 7.7,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.1
+    },
+    {
+      "time": "2026-12-21T19:00",
+      "wind_kn": 4.7,
+      "wind_deg": 294.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 8.4,
       "temp_c": 7.5,
       "rating": "ZU SCHWACH",
       "sources": [
@@ -1440,15 +1104,127 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 0.6
+      "spread_kn": 1.7
     },
     {
-      "time": "2026-12-22T17:00",
-      "wind_kn": 2.1,
+      "time": "2026-12-21T20:00",
+      "wind_kn": 5.0,
       "wind_deg": 292.0,
       "wind_compass": "WNW",
-      "wind_gust_kn": 4.7,
-      "temp_c": 6.9,
+      "wind_gust_kn": 9.6,
+      "temp_c": 7.4,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.4
+    },
+    {
+      "time": "2026-12-21T21:00",
+      "wind_kn": 4.4,
+      "wind_deg": 294.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 10.0,
+      "temp_c": 7.4,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.9
+    },
+    {
+      "time": "2026-12-21T22:00",
+      "wind_kn": 4.4,
+      "wind_deg": 294.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 9.7,
+      "temp_c": 7.2,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.4
+    },
+    {
+      "time": "2026-12-21T23:00",
+      "wind_kn": 5.2,
+      "wind_deg": 290.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 12.1,
+      "temp_c": 7.0,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.8
+    },
+    {
+      "time": "2026-12-22T00:00",
+      "wind_kn": 5.8,
+      "wind_deg": 290.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 13.4,
+      "temp_c": 7.0,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.3
+    },
+    {
+      "time": "2026-12-22T01:00",
+      "wind_kn": 5.5,
+      "wind_deg": 293.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 13.2,
+      "temp_c": 6.8,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.3
+    },
+    {
+      "time": "2026-12-22T02:00",
+      "wind_kn": 5.6,
+      "wind_deg": 290.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 13.4,
+      "temp_c": 6.7,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.5
+    },
+    {
+      "time": "2026-12-22T03:00",
+      "wind_kn": 5.1,
+      "wind_deg": 293.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 13.0,
+      "temp_c": 6.6,
       "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
@@ -1459,11 +1235,107 @@
       "spread_kn": 0.6
     },
     {
-      "time": "2026-12-22T18:00",
-      "wind_kn": 2.0,
+      "time": "2026-12-22T04:00",
+      "wind_kn": 5.1,
+      "wind_deg": 293.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 12.1,
+      "temp_c": 6.6,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.2
+    },
+    {
+      "time": "2026-12-22T05:00",
+      "wind_kn": 4.7,
       "wind_deg": 287.0,
       "wind_compass": "WNW",
-      "wind_gust_kn": 4.7,
+      "wind_gust_kn": 11.7,
+      "temp_c": 6.4,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.3
+    },
+    {
+      "time": "2026-12-22T06:00",
+      "wind_kn": 4.1,
+      "wind_deg": 287.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 10.7,
+      "temp_c": 6.1,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.3
+    },
+    {
+      "time": "2026-12-22T07:00",
+      "wind_kn": 3.0,
+      "wind_deg": 285.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 8.9,
+      "temp_c": 5.9,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.9
+    },
+    {
+      "time": "2026-12-22T08:00",
+      "wind_kn": 1.7,
+      "wind_deg": 297.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 6.8,
+      "temp_c": 5.5,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.5
+    },
+    {
+      "time": "2026-12-22T09:00",
+      "wind_kn": 1.2,
+      "wind_deg": 321.0,
+      "wind_compass": "NW",
+      "wind_gust_kn": 3.5,
+      "temp_c": 5.6,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.6
+    },
+    {
+      "time": "2026-12-22T10:00",
+      "wind_kn": 0.9,
+      "wind_deg": 297.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 2.7,
       "temp_c": 6.3,
       "rating": "ZU SCHWACH",
       "sources": [
@@ -1472,15 +1344,143 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 0.4
+      "spread_kn": 1.4
+    },
+    {
+      "time": "2026-12-22T11:00",
+      "wind_kn": 1.2,
+      "wind_deg": 261.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 3.5,
+      "temp_c": 7.5,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.2
+    },
+    {
+      "time": "2026-12-22T12:00",
+      "wind_kn": 1.4,
+      "wind_deg": 344.0,
+      "wind_compass": "NNW",
+      "wind_gust_kn": 4.1,
+      "temp_c": 8.4,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.8
+    },
+    {
+      "time": "2026-12-22T13:00",
+      "wind_kn": 1.3,
+      "wind_deg": 27.0,
+      "wind_compass": "NNO",
+      "wind_gust_kn": 4.5,
+      "temp_c": 8.9,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.0
+    },
+    {
+      "time": "2026-12-22T14:00",
+      "wind_kn": 1.8,
+      "wind_deg": 58.0,
+      "wind_compass": "ONO",
+      "wind_gust_kn": 5.6,
+      "temp_c": 9.0,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.2
+    },
+    {
+      "time": "2026-12-22T15:00",
+      "wind_kn": 2.0,
+      "wind_deg": 73.0,
+      "wind_compass": "ONO",
+      "wind_gust_kn": 5.2,
+      "temp_c": 8.7,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.2
+    },
+    {
+      "time": "2026-12-22T16:00",
+      "wind_kn": 1.4,
+      "wind_deg": 45.0,
+      "wind_compass": "NO",
+      "wind_gust_kn": 5.1,
+      "temp_c": 7.9,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.3
+    },
+    {
+      "time": "2026-12-22T17:00",
+      "wind_kn": 1.2,
+      "wind_deg": 360.0,
+      "wind_compass": "N",
+      "wind_gust_kn": 2.9,
+      "temp_c": 7.3,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.5
+    },
+    {
+      "time": "2026-12-22T18:00",
+      "wind_kn": 1.6,
+      "wind_deg": 346.0,
+      "wind_compass": "NNW",
+      "wind_gust_kn": 3.1,
+      "temp_c": 6.8,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.8
     },
     {
       "time": "2026-12-22T19:00",
       "wind_kn": 1.8,
-      "wind_deg": 283.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 4.3,
-      "temp_c": 5.8,
+      "wind_deg": 328.0,
+      "wind_compass": "NNW",
+      "wind_gust_kn": 3.9,
+      "temp_c": 6.5,
       "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
@@ -1492,27 +1492,11 @@
     },
     {
       "time": "2026-12-22T20:00",
-      "wind_kn": 1.8,
-      "wind_deg": 283.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 4.1,
-      "temp_c": 5.3,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 1.1
-    },
-    {
-      "time": "2026-12-22T21:00",
-      "wind_kn": 2.0,
-      "wind_deg": 281.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 4.1,
-      "temp_c": 4.9,
+      "wind_kn": 2.1,
+      "wind_deg": 311.0,
+      "wind_compass": "NW",
+      "wind_gust_kn": 4.5,
+      "temp_c": 6.3,
       "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
@@ -1523,60 +1507,28 @@
       "spread_kn": 0.8
     },
     {
-      "time": "2026-12-22T22:00",
-      "wind_kn": 2.2,
-      "wind_deg": 285.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 4.1,
-      "temp_c": 4.5,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 0.1
-    },
-    {
-      "time": "2026-12-22T23:00",
+      "time": "2026-12-22T21:00",
       "wind_kn": 2.3,
-      "wind_deg": 294.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 6.2,
-      "temp_c": 4.1,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 0.0
-    },
-    {
-      "time": "2026-12-23T00:00",
-      "wind_kn": 2.5,
-      "wind_deg": 302.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 6.2,
-      "temp_c": 3.9,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 0.1
-    },
-    {
-      "time": "2026-12-23T01:00",
-      "wind_kn": 2.9,
-      "wind_deg": 307.0,
+      "wind_deg": 312.0,
       "wind_compass": "NW",
-      "wind_gust_kn": 6.2,
-      "temp_c": 3.6,
+      "wind_gust_kn": 5.2,
+      "temp_c": 6.4,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.5
+    },
+    {
+      "time": "2026-12-22T22:00",
+      "wind_kn": 2.7,
+      "wind_deg": 300.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 5.8,
+      "temp_c": 6.5,
       "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
@@ -1587,187 +1539,11 @@
       "spread_kn": 0.4
     },
     {
-      "time": "2026-12-23T02:00",
-      "wind_kn": 3.5,
-      "wind_deg": 304.0,
-      "wind_compass": "NW",
-      "wind_gust_kn": 11.1,
-      "temp_c": 3.4,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 0.2
-    },
-    {
-      "time": "2026-12-23T03:00",
-      "wind_kn": 4.3,
+      "time": "2026-12-22T23:00",
+      "wind_kn": 2.7,
       "wind_deg": 300.0,
       "wind_compass": "WNW",
-      "wind_gust_kn": 11.1,
-      "temp_c": 3.2,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 0.8
-    },
-    {
-      "time": "2026-12-23T04:00",
-      "wind_kn": 4.8,
-      "wind_deg": 297.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 11.1,
-      "temp_c": 3.0,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 2.5
-    },
-    {
-      "time": "2026-12-23T05:00",
-      "wind_kn": 4.8,
-      "wind_deg": 297.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 10.5,
-      "temp_c": 2.8,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 3.3
-    },
-    {
-      "time": "2026-12-23T06:00",
-      "wind_kn": 4.3,
-      "wind_deg": 297.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 10.5,
-      "temp_c": 2.7,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.0
-    },
-    {
-      "time": "2026-12-23T07:00",
-      "wind_kn": 4.1,
-      "wind_deg": 295.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 10.5,
-      "temp_c": 2.7,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.6
-    },
-    {
-      "time": "2026-12-23T08:00",
-      "wind_kn": 4.2,
-      "wind_deg": 292.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 11.3,
-      "temp_c": 3.0,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.2
-    },
-    {
-      "time": "2026-12-23T09:00",
-      "wind_kn": 4.6,
-      "wind_deg": 290.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 11.3,
-      "temp_c": 3.5,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.6
-    },
-    {
-      "time": "2026-12-23T10:00",
-      "wind_kn": 4.7,
-      "wind_deg": 289.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 11.3,
-      "temp_c": 4.1,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 3.3
-    },
-    {
-      "time": "2026-12-23T11:00",
-      "wind_kn": 4.7,
-      "wind_deg": 294.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 11.7,
-      "temp_c": 5.0,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.0
-    },
-    {
-      "time": "2026-12-23T12:00",
-      "wind_kn": 4.7,
-      "wind_deg": 300.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 11.7,
-      "temp_c": 6.0,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.5
-    },
-    {
-      "time": "2026-12-23T13:00",
-      "wind_kn": 4.7,
-      "wind_deg": 305.0,
-      "wind_compass": "NW",
-      "wind_gust_kn": 11.7,
+      "wind_gust_kn": 5.8,
       "temp_c": 6.7,
       "rating": "ZU SCHWACH",
       "sources": [
@@ -1776,14 +1552,14 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 4.4
+      "spread_kn": 0.4
     },
     {
-      "time": "2026-12-23T14:00",
-      "wind_kn": 4.7,
-      "wind_deg": 305.0,
-      "wind_compass": "NW",
-      "wind_gust_kn": 10.7,
+      "time": "2026-12-23T00:00",
+      "wind_kn": 3.0,
+      "wind_deg": 293.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 6.2,
       "temp_c": 6.8,
       "rating": "ZU SCHWACH",
       "sources": [
@@ -1792,15 +1568,47 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 3.5
+      "spread_kn": 0.6
     },
     {
-      "time": "2026-12-23T15:00",
+      "time": "2026-12-23T01:00",
+      "wind_kn": 3.2,
+      "wind_deg": 295.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 7.4,
+      "temp_c": 6.9,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.1
+    },
+    {
+      "time": "2026-12-23T02:00",
+      "wind_kn": 3.8,
+      "wind_deg": 291.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 12.2,
+      "temp_c": 6.7,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.5
+    },
+    {
+      "time": "2026-12-23T03:00",
       "wind_kn": 4.6,
-      "wind_deg": 303.0,
+      "wind_deg": 290.0,
       "wind_compass": "WNW",
-      "wind_gust_kn": 10.7,
-      "temp_c": 6.5,
+      "wind_gust_kn": 12.2,
+      "temp_c": 6.3,
       "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
@@ -1808,303 +1616,15 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 3.9
+      "spread_kn": 0.5
     },
     {
-      "time": "2026-12-23T16:00",
-      "wind_kn": 4.4,
-      "wind_deg": 299.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 10.7,
-      "temp_c": 6.2,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.6
-    },
-    {
-      "time": "2026-12-23T17:00",
-      "wind_kn": 4.4,
-      "wind_deg": 293.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 11.3,
-      "temp_c": 6.0,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 5.3
-    },
-    {
-      "time": "2026-12-23T18:00",
-      "wind_kn": 4.7,
+      "time": "2026-12-23T04:00",
+      "wind_kn": 5.3,
       "wind_deg": 287.0,
       "wind_compass": "WNW",
-      "wind_gust_kn": 11.3,
-      "temp_c": 5.7,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.9
-    },
-    {
-      "time": "2026-12-23T19:00",
-      "wind_kn": 4.8,
-      "wind_deg": 282.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 11.3,
-      "temp_c": 5.5,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.5
-    },
-    {
-      "time": "2026-12-23T20:00",
-      "wind_kn": 5.0,
-      "wind_deg": 281.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 11.3,
-      "temp_c": 5.5,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.3
-    },
-    {
-      "time": "2026-12-23T21:00",
-      "wind_kn": 5.0,
-      "wind_deg": 281.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 11.3,
-      "temp_c": 5.7,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.6
-    },
-    {
-      "time": "2026-12-23T22:00",
-      "wind_kn": 5.0,
-      "wind_deg": 281.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 11.3,
-      "temp_c": 5.7,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.8
-    },
-    {
-      "time": "2026-12-23T23:00",
-      "wind_kn": 4.9,
-      "wind_deg": 279.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 11.1,
-      "temp_c": 5.6,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.6
-    },
-    {
-      "time": "2026-12-24T00:00",
-      "wind_kn": 5.1,
-      "wind_deg": 277.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 11.1,
-      "temp_c": 5.4,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.5
-    },
-    {
-      "time": "2026-12-24T01:00",
-      "wind_kn": 4.9,
-      "wind_deg": 275.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 11.1,
-      "temp_c": 5.2,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.7
-    },
-    {
-      "time": "2026-12-24T02:00",
-      "wind_kn": 4.5,
-      "wind_deg": 275.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 9.3,
-      "temp_c": 5.0,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 5.2
-    },
-    {
-      "time": "2026-12-24T03:00",
-      "wind_kn": 3.9,
-      "wind_deg": 279.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 9.3,
-      "temp_c": 4.9,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 3.9
-    },
-    {
-      "time": "2026-12-24T04:00",
-      "wind_kn": 3.5,
-      "wind_deg": 279.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 9.3,
-      "temp_c": 4.7,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 5.0
-    },
-    {
-      "time": "2026-12-24T05:00",
-      "wind_kn": 3.4,
-      "wind_deg": 280.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 7.4,
-      "temp_c": 4.5,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.7
-    },
-    {
-      "time": "2026-12-24T06:00",
-      "wind_kn": 3.2,
-      "wind_deg": 284.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 7.4,
-      "temp_c": 4.3,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.9
-    },
-    {
-      "time": "2026-12-24T07:00",
-      "wind_kn": 3.4,
-      "wind_deg": 280.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 7.4,
-      "temp_c": 4.5,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.3
-    },
-    {
-      "time": "2026-12-24T08:00",
-      "wind_kn": 3.9,
-      "wind_deg": 273.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 12.6,
-      "temp_c": 5.2,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 4.3
-    },
-    {
-      "time": "2026-12-24T09:00",
-      "wind_kn": 4.7,
-      "wind_deg": 265.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 12.6,
-      "temp_c": 6.2,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-icon_seamless",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 3,
-      "spread_kn": 3.6
-    },
-    {
-      "time": "2026-12-24T10:00",
-      "wind_kn": 5.5,
-      "wind_deg": 262.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 12.6,
-      "temp_c": 7.2,
+      "wind_gust_kn": 12.2,
+      "temp_c": 5.9,
       "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
@@ -2115,13 +1635,77 @@
       "spread_kn": 2.0
     },
     {
-      "time": "2026-12-24T11:00",
-      "wind_kn": 5.7,
-      "wind_deg": 259.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 17.4,
-      "temp_c": 8.2,
+      "time": "2026-12-23T05:00",
+      "wind_kn": 5.6,
+      "wind_deg": 284.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 15.2,
+      "temp_c": 5.4,
       "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.5
+    },
+    {
+      "time": "2026-12-23T06:00",
+      "wind_kn": 5.8,
+      "wind_deg": 282.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 15.2,
+      "temp_c": 4.9,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.5
+    },
+    {
+      "time": "2026-12-23T07:00",
+      "wind_kn": 6.1,
+      "wind_deg": 279.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 15.2,
+      "temp_c": 4.6,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.6
+    },
+    {
+      "time": "2026-12-23T08:00",
+      "wind_kn": 6.9,
+      "wind_deg": 278.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 20.2,
+      "temp_c": 4.7,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.5
+    },
+    {
+      "time": "2026-12-23T09:00",
+      "wind_kn": 7.8,
+      "wind_deg": 277.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 20.2,
+      "temp_c": 4.9,
+      "rating": "OK",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-icon_seamless",
@@ -2131,13 +1715,125 @@
       "spread_kn": 1.4
     },
     {
-      "time": "2026-12-24T12:00",
-      "wind_kn": 5.9,
-      "wind_deg": 260.0,
+      "time": "2026-12-23T10:00",
+      "wind_kn": 8.4,
+      "wind_deg": 278.0,
       "wind_compass": "W",
-      "wind_gust_kn": 16.4,
-      "temp_c": 9.4,
-      "rating": "ZU SCHWACH",
+      "wind_gust_kn": 20.2,
+      "temp_c": 5.3,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.4
+    },
+    {
+      "time": "2026-12-23T11:00",
+      "wind_kn": 8.3,
+      "wind_deg": 279.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 18.9,
+      "temp_c": 5.9,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.4
+    },
+    {
+      "time": "2026-12-23T12:00",
+      "wind_kn": 7.7,
+      "wind_deg": 282.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 18.9,
+      "temp_c": 6.7,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.5
+    },
+    {
+      "time": "2026-12-23T13:00",
+      "wind_kn": 7.2,
+      "wind_deg": 284.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 18.9,
+      "temp_c": 7.2,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.9
+    },
+    {
+      "time": "2026-12-23T14:00",
+      "wind_kn": 7.0,
+      "wind_deg": 283.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 16.5,
+      "temp_c": 7.2,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.2
+    },
+    {
+      "time": "2026-12-23T15:00",
+      "wind_kn": 7.1,
+      "wind_deg": 279.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 16.5,
+      "temp_c": 7.1,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.4
+    },
+    {
+      "time": "2026-12-23T16:00",
+      "wind_kn": 7.1,
+      "wind_deg": 278.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 16.5,
+      "temp_c": 6.8,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.9
+    },
+    {
+      "time": "2026-12-23T17:00",
+      "wind_kn": 7.3,
+      "wind_deg": 278.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 17.1,
+      "temp_c": 6.5,
+      "rating": "OK",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-icon_seamless",
@@ -2147,12 +1843,60 @@
       "spread_kn": 2.4
     },
     {
-      "time": "2026-12-24T13:00",
-      "wind_kn": 5.9,
-      "wind_deg": 258.0,
-      "wind_compass": "WSW",
-      "wind_gust_kn": 15.4,
-      "temp_c": 10.4,
+      "time": "2026-12-23T18:00",
+      "wind_kn": 7.3,
+      "wind_deg": 279.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 17.1,
+      "temp_c": 6.2,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.3
+    },
+    {
+      "time": "2026-12-23T19:00",
+      "wind_kn": 7.3,
+      "wind_deg": 279.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 17.1,
+      "temp_c": 5.9,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.0
+    },
+    {
+      "time": "2026-12-23T20:00",
+      "wind_kn": 6.7,
+      "wind_deg": 280.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 12.4,
+      "temp_c": 5.7,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.6
+    },
+    {
+      "time": "2026-12-23T21:00",
+      "wind_kn": 5.7,
+      "wind_deg": 280.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 12.4,
+      "temp_c": 5.7,
       "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
@@ -2160,15 +1904,15 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 2.8
+      "spread_kn": 3.9
     },
     {
-      "time": "2026-12-24T14:00",
-      "wind_kn": 4.4,
-      "wind_deg": 249.0,
-      "wind_compass": "WSW",
-      "wind_gust_kn": 7.6,
-      "temp_c": 10.4,
+      "time": "2026-12-23T22:00",
+      "wind_kn": 5.3,
+      "wind_deg": 278.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 12.4,
+      "temp_c": 5.7,
       "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
@@ -2179,12 +1923,12 @@
       "spread_kn": 4.5
     },
     {
-      "time": "2026-12-24T15:00",
-      "wind_kn": 2.7,
-      "wind_deg": 225.0,
-      "wind_compass": "SW",
-      "wind_gust_kn": 7.6,
-      "temp_c": 9.9,
+      "time": "2026-12-23T23:00",
+      "wind_kn": 5.9,
+      "wind_deg": 276.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 17.3,
+      "temp_c": 5.9,
       "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
@@ -2192,71 +1936,327 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 6.2
+      "spread_kn": 3.6
+    },
+    {
+      "time": "2026-12-24T00:00",
+      "wind_kn": 6.8,
+      "wind_deg": 273.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 17.3,
+      "temp_c": 6.2,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.8
+    },
+    {
+      "time": "2026-12-24T01:00",
+      "wind_kn": 7.4,
+      "wind_deg": 272.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 17.3,
+      "temp_c": 6.4,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.2
+    },
+    {
+      "time": "2026-12-24T02:00",
+      "wind_kn": 7.2,
+      "wind_deg": 273.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 15.0,
+      "temp_c": 6.2,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.5
+    },
+    {
+      "time": "2026-12-24T03:00",
+      "wind_kn": 6.7,
+      "wind_deg": 277.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 15.0,
+      "temp_c": 6.0,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.1
+    },
+    {
+      "time": "2026-12-24T04:00",
+      "wind_kn": 6.5,
+      "wind_deg": 277.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 15.0,
+      "temp_c": 6.0,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.0
+    },
+    {
+      "time": "2026-12-24T05:00",
+      "wind_kn": 6.8,
+      "wind_deg": 273.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 18.9,
+      "temp_c": 6.6,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 1.3
+    },
+    {
+      "time": "2026-12-24T06:00",
+      "wind_kn": 7.4,
+      "wind_deg": 268.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 18.9,
+      "temp_c": 7.4,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.7
+    },
+    {
+      "time": "2026-12-24T07:00",
+      "wind_kn": 8.0,
+      "wind_deg": 264.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 18.9,
+      "temp_c": 8.1,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.3
+    },
+    {
+      "time": "2026-12-24T08:00",
+      "wind_kn": 8.5,
+      "wind_deg": 261.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 22.7,
+      "temp_c": 8.5,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.3
+    },
+    {
+      "time": "2026-12-24T09:00",
+      "wind_kn": 9.1,
+      "wind_deg": 259.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 22.7,
+      "temp_c": 8.6,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 0.8
+    },
+    {
+      "time": "2026-12-24T10:00",
+      "wind_kn": 9.5,
+      "wind_deg": 259.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 22.7,
+      "temp_c": 8.9,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.0
+    },
+    {
+      "time": "2026-12-24T11:00",
+      "wind_kn": 10.0,
+      "wind_deg": 264.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 27.6,
+      "temp_c": 9.4,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.9
+    },
+    {
+      "time": "2026-12-24T12:00",
+      "wind_kn": 10.3,
+      "wind_deg": 270.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 27.6,
+      "temp_c": 10.0,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.0
+    },
+    {
+      "time": "2026-12-24T13:00",
+      "wind_kn": 10.9,
+      "wind_deg": 275.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 27.6,
+      "temp_c": 10.5,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.2
+    },
+    {
+      "time": "2026-12-24T14:00",
+      "wind_kn": 11.6,
+      "wind_deg": 278.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 29.5,
+      "temp_c": 10.8,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 2.7
+    },
+    {
+      "time": "2026-12-24T15:00",
+      "wind_kn": 12.2,
+      "wind_deg": 278.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 29.5,
+      "temp_c": 11.0,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-icon_seamless",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 3,
+      "spread_kn": 3.3
     },
     {
       "time": "2026-12-24T16:00",
-      "wind_kn": 2.2,
-      "wind_deg": 190.0,
-      "wind_compass": "S",
-      "wind_gust_kn": 7.6,
-      "temp_c": 8.9,
-      "rating": "ZU SCHWACH",
+      "wind_kn": 12.4,
+      "wind_deg": 279.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 29.5,
+      "temp_c": 11.1,
+      "rating": "OK",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-icon_seamless",
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 6.8
+      "spread_kn": 3.4
     },
     {
       "time": "2026-12-24T17:00",
-      "wind_kn": 2.3,
-      "wind_deg": 180.0,
-      "wind_compass": "S",
-      "wind_gust_kn": 5.1,
-      "temp_c": 7.5,
-      "rating": "ZU SCHWACH",
+      "wind_kn": 11.7,
+      "wind_deg": 279.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 26.2,
+      "temp_c": 11.2,
+      "rating": "OK",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-icon_seamless",
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 6.4
+      "spread_kn": 3.0
     },
     {
       "time": "2026-12-24T18:00",
-      "wind_kn": 2.3,
-      "wind_deg": 185.0,
-      "wind_compass": "S",
-      "wind_gust_kn": 5.1,
-      "temp_c": 5.7,
-      "rating": "ZU SCHWACH",
+      "wind_kn": 10.8,
+      "wind_deg": 278.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 25.0,
+      "temp_c": 11.1,
+      "rating": "OK",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-icon_seamless",
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 6.3
+      "spread_kn": 2.2
     },
     {
       "time": "2026-12-24T19:00",
-      "wind_kn": 2.1,
-      "wind_deg": 185.0,
-      "wind_compass": "S",
-      "wind_gust_kn": 5.1,
-      "temp_c": 4.4,
-      "rating": "ZU SCHWACH",
+      "wind_kn": 10.1,
+      "wind_deg": 276.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 23.8,
+      "temp_c": 11.0,
+      "rating": "OK",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-icon_seamless",
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 6.4
+      "spread_kn": 1.6
     },
     {
       "time": "2026-12-24T20:00",
@@ -3076,10 +3076,10 @@
     },
     {
       "time": "2026-12-26T23:00",
-      "wind_kn": 3.2,
+      "wind_kn": 1.7,
       "wind_deg": 90.0,
       "wind_compass": "O",
-      "wind_gust_kn": 4.9,
+      "wind_gust_kn": 3.8,
       "temp_c": 2.0,
       "rating": "ZU SCHWACH",
       "sources": [
@@ -3088,11 +3088,11 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 1.8
+      "spread_kn": 1.9
     },
     {
       "time": "2026-12-27T00:00",
-      "wind_kn": 3.6,
+      "wind_kn": 1.6,
       "wind_deg": 90.0,
       "wind_compass": "O",
       "wind_gust_kn": 3.9,
@@ -3104,11 +3104,11 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 4.0
+      "spread_kn": 2.5
     },
     {
       "time": "2026-12-27T01:00",
-      "wind_kn": 3.3,
+      "wind_kn": 1.4,
       "wind_deg": 270.0,
       "wind_compass": "W",
       "wind_gust_kn": 3.3,
@@ -3120,44 +3120,44 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 3,
-      "spread_kn": 7.2
+      "spread_kn": 2.9
     },
     {
       "time": "2026-12-27T02:00",
-      "wind_kn": 7.0,
-      "wind_deg": 293.0,
+      "wind_kn": 2.0,
+      "wind_deg": 298.0,
       "wind_compass": "WNW",
-      "wind_gust_kn": 13.4,
+      "wind_gust_kn": 4.8,
       "temp_c": 5.3,
-      "rating": "GUT",
+      "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 8.6
+      "spread_kn": 1.3
     },
     {
       "time": "2026-12-27T03:00",
-      "wind_kn": 6.4,
-      "wind_deg": 294.0,
+      "wind_kn": 2.6,
+      "wind_deg": 298.0,
       "wind_compass": "WNW",
-      "wind_gust_kn": 13.8,
+      "wind_gust_kn": 5.5,
       "temp_c": 5.6,
-      "rating": "GUT",
+      "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 9.0
+      "spread_kn": 1.4
     },
     {
       "time": "2026-12-27T04:00",
-      "wind_kn": 5.6,
-      "wind_deg": 288.0,
+      "wind_kn": 3.2,
+      "wind_deg": 291.0,
       "wind_compass": "WNW",
-      "wind_gust_kn": 14.3,
+      "wind_gust_kn": 6.7,
       "temp_c": 5.9,
       "rating": "ZU SCHWACH",
       "sources": [
@@ -3165,14 +3165,14 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 9.1
+      "spread_kn": 4.1
     },
     {
       "time": "2026-12-27T05:00",
-      "wind_kn": 4.9,
-      "wind_deg": 246.0,
+      "wind_kn": 4.0,
+      "wind_deg": 248.0,
       "wind_compass": "WSW",
-      "wind_gust_kn": 15.1,
+      "wind_gust_kn": 8.3,
       "temp_c": 6.2,
       "rating": "ZU SCHWACH",
       "sources": [
@@ -3180,14 +3180,14 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 8.5
+      "spread_kn": 6.5
     },
     {
       "time": "2026-12-27T06:00",
-      "wind_kn": 5.3,
+      "wind_kn": 5.5,
       "wind_deg": 228.0,
       "wind_compass": "SW",
-      "wind_gust_kn": 16.0,
+      "wind_gust_kn": 9.8,
       "temp_c": 6.4,
       "rating": "ZU SCHWACH",
       "sources": [
@@ -3195,29 +3195,29 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 6.6
+      "spread_kn": 6.9
     },
     {
       "time": "2026-12-27T07:00",
-      "wind_kn": 5.8,
+      "wind_kn": 6.4,
       "wind_deg": 226.0,
       "wind_compass": "SW",
-      "wind_gust_kn": 17.0,
+      "wind_gust_kn": 11.1,
       "temp_c": 6.8,
-      "rating": "ZU SCHWACH",
+      "rating": "BEDINGT",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 5.5
+      "spread_kn": 6.8
     },
     {
       "time": "2026-12-27T08:00",
-      "wind_kn": 6.0,
-      "wind_deg": 224.0,
+      "wind_kn": 6.5,
+      "wind_deg": 223.0,
       "wind_compass": "SW",
-      "wind_gust_kn": 18.3,
+      "wind_gust_kn": 12.4,
       "temp_c": 7.1,
       "rating": "BEDINGT",
       "sources": [
@@ -3225,16 +3225,46 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 5.9
+      "spread_kn": 6.9
     },
     {
       "time": "2026-12-27T09:00",
-      "wind_kn": 6.3,
-      "wind_deg": 218.0,
+      "wind_kn": 6.2,
+      "wind_deg": 219.0,
       "wind_compass": "SW",
-      "wind_gust_kn": 19.5,
+      "wind_gust_kn": 13.7,
       "temp_c": 7.5,
       "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 7.0
+    },
+    {
+      "time": "2026-12-27T10:00",
+      "wind_kn": 5.7,
+      "wind_deg": 217.0,
+      "wind_compass": "SW",
+      "wind_gust_kn": 14.2,
+      "temp_c": 8.0,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 6.9
+    },
+    {
+      "time": "2026-12-27T11:00",
+      "wind_kn": 4.8,
+      "wind_deg": 219.0,
+      "wind_compass": "SW",
+      "wind_gust_kn": 13.3,
+      "temp_c": 8.6,
+      "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-gfs_seamless"
@@ -3243,133 +3273,43 @@
       "spread_kn": 7.2
     },
     {
-      "time": "2026-12-27T10:00",
-      "wind_kn": 6.6,
-      "wind_deg": 215.0,
-      "wind_compass": "SW",
-      "wind_gust_kn": 20.4,
-      "temp_c": 8.0,
-      "rating": "BEDINGT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 8.7
-    },
-    {
-      "time": "2026-12-27T11:00",
-      "wind_kn": 6.6,
-      "wind_deg": 215.0,
-      "wind_compass": "SW",
-      "wind_gust_kn": 19.8,
-      "temp_c": 8.6,
-      "rating": "BEDINGT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 10.8
-    },
-    {
       "time": "2026-12-27T12:00",
-      "wind_kn": 6.5,
-      "wind_deg": 324.0,
-      "wind_compass": "NW",
-      "wind_gust_kn": 18.6,
+      "wind_kn": 4.0,
+      "wind_deg": 332.0,
+      "wind_compass": "NNW",
+      "wind_gust_kn": 12.1,
       "temp_c": 9.2,
-      "rating": "PERFEKT",
+      "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 12.6
+      "spread_kn": 7.5
     },
     {
       "time": "2026-12-27T13:00",
-      "wind_kn": 7.5,
-      "wind_deg": 292.0,
+      "wind_kn": 4.6,
+      "wind_deg": 300.0,
       "wind_compass": "WNW",
-      "wind_gust_kn": 18.7,
+      "wind_gust_kn": 11.9,
       "temp_c": 9.4,
-      "rating": "GUT",
+      "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 11.3
+      "spread_kn": 5.4
     },
     {
       "time": "2026-12-27T14:00",
-      "wind_kn": 8.9,
-      "wind_deg": 282.0,
+      "wind_kn": 5.9,
+      "wind_deg": 292.0,
       "wind_compass": "WNW",
-      "wind_gust_kn": 21.5,
+      "wind_gust_kn": 14.6,
       "temp_c": 9.4,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 8.0
-    },
-    {
-      "time": "2026-12-27T15:00",
-      "wind_kn": 10.4,
-      "wind_deg": 279.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 25.6,
-      "temp_c": 9.1,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 3.5
-    },
-    {
-      "time": "2026-12-27T16:00",
-      "wind_kn": 11.4,
-      "wind_deg": 278.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 28.7,
-      "temp_c": 8.6,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 0.1
-    },
-    {
-      "time": "2026-12-27T17:00",
-      "wind_kn": 11.3,
-      "wind_deg": 278.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 29.9,
-      "temp_c": 7.8,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 1.6
-    },
-    {
-      "time": "2026-12-27T18:00",
-      "wind_kn": 10.7,
-      "wind_deg": 279.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 30.0,
-      "temp_c": 7.2,
-      "rating": "OK",
+      "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-gfs_seamless"
@@ -3378,117 +3318,12 @@
       "spread_kn": 2.0
     },
     {
-      "time": "2026-12-27T19:00",
-      "wind_kn": 10.3,
-      "wind_deg": 280.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 29.9,
-      "temp_c": 6.7,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 2.2
-    },
-    {
-      "time": "2026-12-27T20:00",
-      "wind_kn": 10.3,
-      "wind_deg": 282.0,
+      "time": "2026-12-27T15:00",
+      "wind_kn": 7.5,
+      "wind_deg": 288.0,
       "wind_compass": "WNW",
-      "wind_gust_kn": 29.6,
-      "temp_c": 6.4,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 2.4
-    },
-    {
-      "time": "2026-12-27T21:00",
-      "wind_kn": 10.4,
-      "wind_deg": 282.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 28.9,
-      "temp_c": 6.4,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 2.5
-    },
-    {
-      "time": "2026-12-27T22:00",
-      "wind_kn": 10.7,
-      "wind_deg": 284.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 28.0,
-      "temp_c": 6.3,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 2.5
-    },
-    {
-      "time": "2026-12-27T23:00",
-      "wind_kn": 10.9,
-      "wind_deg": 287.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 27.2,
-      "temp_c": 5.9,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 2.5
-    },
-    {
-      "time": "2026-12-28T00:00",
-      "wind_kn": 11.4,
-      "wind_deg": 292.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 26.4,
-      "temp_c": 5.3,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 2.7
-    },
-    {
-      "time": "2026-12-28T01:00",
-      "wind_kn": 11.8,
-      "wind_deg": 294.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 25.5,
-      "temp_c": 4.9,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 2.8
-    },
-    {
-      "time": "2026-12-28T02:00",
-      "wind_kn": 11.9,
-      "wind_deg": 296.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 25.0,
-      "temp_c": 4.7,
+      "wind_gust_kn": 18.6,
+      "temp_c": 9.1,
       "rating": "GUT",
       "sources": [
         "open-meteo-best_match",
@@ -3498,11 +3333,161 @@
       "spread_kn": 2.3
     },
     {
-      "time": "2026-12-28T03:00",
-      "wind_kn": 11.9,
-      "wind_deg": 297.0,
+      "time": "2026-12-27T16:00",
+      "wind_kn": 8.8,
+      "wind_deg": 286.0,
       "wind_compass": "WNW",
-      "wind_gust_kn": 24.6,
+      "wind_gust_kn": 21.5,
+      "temp_c": 8.6,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 5.5
+    },
+    {
+      "time": "2026-12-27T17:00",
+      "wind_kn": 8.9,
+      "wind_deg": 285.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 22.6,
+      "temp_c": 7.8,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 6.4
+    },
+    {
+      "time": "2026-12-27T18:00",
+      "wind_kn": 8.6,
+      "wind_deg": 284.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 22.9,
+      "temp_c": 7.2,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 6.3
+    },
+    {
+      "time": "2026-12-27T19:00",
+      "wind_kn": 8.4,
+      "wind_deg": 285.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 22.9,
+      "temp_c": 6.7,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 6.0
+    },
+    {
+      "time": "2026-12-27T20:00",
+      "wind_kn": 8.6,
+      "wind_deg": 285.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 23.0,
+      "temp_c": 6.4,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 5.8
+    },
+    {
+      "time": "2026-12-27T21:00",
+      "wind_kn": 9.0,
+      "wind_deg": 284.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 22.9,
+      "temp_c": 6.4,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 5.4
+    },
+    {
+      "time": "2026-12-27T22:00",
+      "wind_kn": 9.4,
+      "wind_deg": 286.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 22.8,
+      "temp_c": 6.3,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 4.9
+    },
+    {
+      "time": "2026-12-27T23:00",
+      "wind_kn": 9.9,
+      "wind_deg": 288.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 22.6,
+      "temp_c": 5.9,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 4.5
+    },
+    {
+      "time": "2026-12-28T00:00",
+      "wind_kn": 10.6,
+      "wind_deg": 293.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 22.4,
+      "temp_c": 5.3,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 4.5
+    },
+    {
+      "time": "2026-12-28T01:00",
+      "wind_kn": 10.9,
+      "wind_deg": 296.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 21.9,
+      "temp_c": 4.9,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 4.5
+    },
+    {
+      "time": "2026-12-28T02:00",
+      "wind_kn": 10.9,
+      "wind_deg": 298.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 21.5,
       "temp_c": 4.7,
       "rating": "GUT",
       "sources": [
@@ -3510,89 +3495,29 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 1.5
+      "spread_kn": 4.3
+    },
+    {
+      "time": "2026-12-28T03:00",
+      "wind_kn": 10.6,
+      "wind_deg": 299.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 21.1,
+      "temp_c": 4.7,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 4.1
     },
     {
       "time": "2026-12-28T04:00",
-      "wind_kn": 11.8,
-      "wind_deg": 297.0,
+      "wind_kn": 10.1,
+      "wind_deg": 300.0,
       "wind_compass": "WNW",
-      "wind_gust_kn": 24.2,
-      "temp_c": 4.7,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 0.1
-    },
-    {
-      "time": "2026-12-28T05:00",
-      "wind_kn": 11.4,
-      "wind_deg": 294.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 24.2,
-      "temp_c": 4.5,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 1.6
-    },
-    {
-      "time": "2026-12-28T06:00",
-      "wind_kn": 11.1,
-      "wind_deg": 289.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 24.3,
-      "temp_c": 4.3,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 2.9
-    },
-    {
-      "time": "2026-12-28T07:00",
-      "wind_kn": 10.9,
-      "wind_deg": 285.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 24.2,
-      "temp_c": 4.3,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 3.7
-    },
-    {
-      "time": "2026-12-28T08:00",
-      "wind_kn": 10.9,
-      "wind_deg": 286.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 24.0,
-      "temp_c": 4.4,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 3.7
-    },
-    {
-      "time": "2026-12-28T09:00",
-      "wind_kn": 11.1,
-      "wind_deg": 290.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 23.8,
+      "wind_gust_kn": 20.7,
       "temp_c": 4.7,
       "rating": "GUT",
       "sources": [
@@ -3603,11 +3528,86 @@
       "spread_kn": 3.4
     },
     {
-      "time": "2026-12-28T10:00",
-      "wind_kn": 11.1,
-      "wind_deg": 292.0,
+      "time": "2026-12-28T05:00",
+      "wind_kn": 9.4,
+      "wind_deg": 298.0,
       "wind_compass": "WNW",
-      "wind_gust_kn": 23.9,
+      "wind_gust_kn": 20.4,
+      "temp_c": 4.5,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 2.4
+    },
+    {
+      "time": "2026-12-28T06:00",
+      "wind_kn": 8.8,
+      "wind_deg": 293.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 20.2,
+      "temp_c": 4.3,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 1.6
+    },
+    {
+      "time": "2026-12-28T07:00",
+      "wind_kn": 8.5,
+      "wind_deg": 290.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 20.1,
+      "temp_c": 4.3,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 1.2
+    },
+    {
+      "time": "2026-12-28T08:00",
+      "wind_kn": 8.5,
+      "wind_deg": 291.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 19.6,
+      "temp_c": 4.4,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 1.2
+    },
+    {
+      "time": "2026-12-28T09:00",
+      "wind_kn": 8.8,
+      "wind_deg": 296.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 19.4,
+      "temp_c": 4.7,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 1.3
+    },
+    {
+      "time": "2026-12-28T10:00",
+      "wind_kn": 9.0,
+      "wind_deg": 298.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 19.0,
       "temp_c": 5.0,
       "rating": "GUT",
       "sources": [
@@ -3615,14 +3615,14 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 2.9
+      "spread_kn": 1.4
     },
     {
       "time": "2026-12-28T11:00",
-      "wind_kn": 10.9,
-      "wind_deg": 294.0,
+      "wind_kn": 8.9,
+      "wind_deg": 300.0,
       "wind_compass": "WNW",
-      "wind_gust_kn": 24.0,
+      "wind_gust_kn": 19.1,
       "temp_c": 5.5,
       "rating": "GUT",
       "sources": [
@@ -3630,15 +3630,120 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 3.2
+      "spread_kn": 0.8
     },
     {
       "time": "2026-12-28T12:00",
-      "wind_kn": 10.4,
-      "wind_deg": 296.0,
+      "wind_kn": 8.6,
+      "wind_deg": 301.0,
       "wind_compass": "WNW",
-      "wind_gust_kn": 24.1,
+      "wind_gust_kn": 19.1,
       "temp_c": 6.0,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 0.1
+    },
+    {
+      "time": "2026-12-28T13:00",
+      "wind_kn": 8.4,
+      "wind_deg": 300.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 19.1,
+      "temp_c": 6.3,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 0.2
+    },
+    {
+      "time": "2026-12-28T14:00",
+      "wind_kn": 8.3,
+      "wind_deg": 298.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 19.1,
+      "temp_c": 6.2,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 0.5
+    },
+    {
+      "time": "2026-12-28T15:00",
+      "wind_kn": 8.2,
+      "wind_deg": 294.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 18.9,
+      "temp_c": 6.0,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 1.7
+    },
+    {
+      "time": "2026-12-28T16:00",
+      "wind_kn": 8.1,
+      "wind_deg": 292.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 19.1,
+      "temp_c": 5.5,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 2.6
+    },
+    {
+      "time": "2026-12-28T17:00",
+      "wind_kn": 7.7,
+      "wind_deg": 288.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 19.6,
+      "temp_c": 5.1,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 3.3
+    },
+    {
+      "time": "2026-12-28T18:00",
+      "wind_kn": 7.3,
+      "wind_deg": 286.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 20.4,
+      "temp_c": 4.7,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 3.6
+    },
+    {
+      "time": "2026-12-28T19:00",
+      "wind_kn": 7.1,
+      "wind_deg": 282.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 20.9,
+      "temp_c": 4.4,
       "rating": "GUT",
       "sources": [
         "open-meteo-best_match",
@@ -3648,116 +3753,11 @@
       "spread_kn": 3.5
     },
     {
-      "time": "2026-12-28T13:00",
-      "wind_kn": 10.2,
-      "wind_deg": 294.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 24.1,
-      "temp_c": 6.3,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 3.7
-    },
-    {
-      "time": "2026-12-28T14:00",
-      "wind_kn": 10.1,
-      "wind_deg": 292.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 23.9,
-      "temp_c": 6.2,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 2.9
-    },
-    {
-      "time": "2026-12-28T15:00",
-      "wind_kn": 10.0,
-      "wind_deg": 289.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 23.4,
-      "temp_c": 6.0,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 1.8
-    },
-    {
-      "time": "2026-12-28T16:00",
-      "wind_kn": 9.9,
-      "wind_deg": 286.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 23.3,
-      "temp_c": 5.5,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 0.9
-    },
-    {
-      "time": "2026-12-28T17:00",
-      "wind_kn": 9.5,
-      "wind_deg": 284.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 23.6,
-      "temp_c": 5.1,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 0.4
-    },
-    {
-      "time": "2026-12-28T18:00",
-      "wind_kn": 9.1,
-      "wind_deg": 282.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 24.0,
-      "temp_c": 4.7,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 0.1
-    },
-    {
-      "time": "2026-12-28T19:00",
-      "wind_kn": 8.9,
-      "wind_deg": 279.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 24.3,
-      "temp_c": 4.4,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 0.1
-    },
-    {
       "time": "2026-12-28T20:00",
-      "wind_kn": 8.6,
-      "wind_deg": 276.0,
+      "wind_kn": 7.0,
+      "wind_deg": 280.0,
       "wind_compass": "W",
-      "wind_gust_kn": 24.0,
+      "wind_gust_kn": 20.8,
       "temp_c": 4.2,
       "rating": "OK",
       "sources": [
@@ -3765,14 +3765,14 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 0.1
+      "spread_kn": 3.2
     },
     {
       "time": "2026-12-28T21:00",
-      "wind_kn": 8.6,
-      "wind_deg": 274.0,
+      "wind_kn": 7.1,
+      "wind_deg": 276.0,
       "wind_compass": "W",
-      "wind_gust_kn": 23.4,
+      "wind_gust_kn": 20.2,
       "temp_c": 4.1,
       "rating": "OK",
       "sources": [
@@ -3780,75 +3780,15 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 0.3
+      "spread_kn": 2.7
     },
     {
       "time": "2026-12-28T22:00",
-      "wind_kn": 8.7,
-      "wind_deg": 273.0,
+      "wind_kn": 7.3,
+      "wind_deg": 274.0,
       "wind_compass": "W",
-      "wind_gust_kn": 22.9,
+      "wind_gust_kn": 20.0,
       "temp_c": 4.0,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 0.2
-    },
-    {
-      "time": "2026-12-28T23:00",
-      "wind_kn": 8.9,
-      "wind_deg": 272.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 22.6,
-      "temp_c": 3.9,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 0.1
-    },
-    {
-      "time": "2026-12-29T00:00",
-      "wind_kn": 9.3,
-      "wind_deg": 272.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 22.8,
-      "temp_c": 3.9,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 0.8
-    },
-    {
-      "time": "2026-12-29T01:00",
-      "wind_kn": 9.8,
-      "wind_deg": 272.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 23.1,
-      "temp_c": 3.9,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 1.5
-    },
-    {
-      "time": "2026-12-29T02:00",
-      "wind_kn": 10.2,
-      "wind_deg": 272.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 23.7,
-      "temp_c": 3.9,
       "rating": "OK",
       "sources": [
         "open-meteo-best_match",
@@ -3858,117 +3798,42 @@
       "spread_kn": 2.5
     },
     {
-      "time": "2026-12-29T03:00",
-      "wind_kn": 10.8,
+      "time": "2026-12-28T23:00",
+      "wind_kn": 7.8,
       "wind_deg": 274.0,
       "wind_compass": "W",
-      "wind_gust_kn": 24.6,
-      "temp_c": 4.0,
+      "wind_gust_kn": 19.8,
+      "temp_c": 3.9,
       "rating": "OK",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 3.7
+      "spread_kn": 2.4
     },
     {
-      "time": "2026-12-29T04:00",
-      "wind_kn": 11.1,
-      "wind_deg": 274.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 25.1,
-      "temp_c": 4.0,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 4.6
-    },
-    {
-      "time": "2026-12-29T05:00",
-      "wind_kn": 11.2,
-      "wind_deg": 274.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 25.6,
-      "temp_c": 3.8,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 4.8
-    },
-    {
-      "time": "2026-12-29T06:00",
-      "wind_kn": 11.2,
-      "wind_deg": 274.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 25.9,
-      "temp_c": 3.8,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 4.7
-    },
-    {
-      "time": "2026-12-29T07:00",
-      "wind_kn": 11.3,
-      "wind_deg": 274.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 26.4,
-      "temp_c": 3.8,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 4.5
-    },
-    {
-      "time": "2026-12-29T08:00",
-      "wind_kn": 11.8,
+      "time": "2026-12-29T00:00",
+      "wind_kn": 8.4,
       "wind_deg": 273.0,
       "wind_compass": "W",
-      "wind_gust_kn": 26.9,
-      "temp_c": 4.0,
+      "wind_gust_kn": 20.1,
+      "temp_c": 3.9,
       "rating": "OK",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 4.5
+      "spread_kn": 2.6
     },
     {
-      "time": "2026-12-29T09:00",
-      "wind_kn": 12.4,
+      "time": "2026-12-29T01:00",
+      "wind_kn": 8.9,
       "wind_deg": 272.0,
       "wind_compass": "W",
-      "wind_gust_kn": 27.5,
-      "temp_c": 4.6,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 4.1
-    },
-    {
-      "time": "2026-12-29T10:00",
-      "wind_kn": 12.6,
-      "wind_deg": 272.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 28.3,
-      "temp_c": 5.2,
+      "wind_gust_kn": 20.6,
+      "temp_c": 3.9,
       "rating": "OK",
       "sources": [
         "open-meteo-best_match",
@@ -3978,927 +3843,27 @@
       "spread_kn": 3.1
     },
     {
-      "time": "2026-12-29T11:00",
-      "wind_kn": 12.7,
-      "wind_deg": 274.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 28.6,
-      "temp_c": 5.8,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 1.6
-    },
-    {
-      "time": "2026-12-29T12:00",
-      "wind_kn": 12.4,
-      "wind_deg": 278.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 28.9,
-      "temp_c": 6.4,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 0.1
-    },
-    {
-      "time": "2026-12-29T13:00",
-      "wind_kn": 12.3,
-      "wind_deg": 283.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 29.1,
-      "temp_c": 6.8,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 0.4
-    },
-    {
-      "time": "2026-12-29T14:00",
-      "wind_kn": 12.1,
-      "wind_deg": 284.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 29.2,
-      "temp_c": 6.8,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 0.2
-    },
-    {
-      "time": "2026-12-29T15:00",
-      "wind_kn": 11.8,
-      "wind_deg": 285.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 29.4,
-      "temp_c": 6.6,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 1.7
-    },
-    {
-      "time": "2026-12-29T16:00",
-      "wind_kn": 11.2,
-      "wind_deg": 285.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 29.6,
-      "temp_c": 6.3,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 3.0
-    },
-    {
-      "time": "2026-12-29T17:00",
-      "wind_kn": 10.4,
-      "wind_deg": 284.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 29.5,
-      "temp_c": 5.9,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 4.1
-    },
-    {
-      "time": "2026-12-29T18:00",
-      "wind_kn": 9.8,
-      "wind_deg": 282.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 29.4,
-      "temp_c": 5.4,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 5.1
-    },
-    {
-      "time": "2026-12-29T19:00",
-      "wind_kn": 9.4,
-      "wind_deg": 281.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 29.1,
-      "temp_c": 5.0,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 5.9
-    },
-    {
-      "time": "2026-12-29T20:00",
+      "time": "2026-12-29T02:00",
       "wind_kn": 9.6,
-      "wind_deg": 279.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 28.5,
-      "temp_c": 4.7,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 6.9
-    },
-    {
-      "time": "2026-12-29T21:00",
-      "wind_kn": 9.8,
-      "wind_deg": 276.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 28.0,
-      "temp_c": 4.3,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 7.7
-    },
-    {
-      "time": "2026-12-29T22:00",
-      "wind_kn": 10.1,
-      "wind_deg": 274.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 27.1,
-      "temp_c": 4.1,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 8.1
-    },
-    {
-      "time": "2026-12-29T23:00",
-      "wind_kn": 10.2,
-      "wind_deg": 272.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 26.4,
-      "temp_c": 3.8,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 7.9
-    },
-    {
-      "time": "2026-12-30T00:00",
-      "wind_kn": 10.1,
-      "wind_deg": 270.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 25.7,
-      "temp_c": 3.5,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 7.3
-    },
-    {
-      "time": "2026-12-30T01:00",
-      "wind_kn": 9.8,
-      "wind_deg": 268.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 25.2,
-      "temp_c": 3.3,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 7.1
-    },
-    {
-      "time": "2026-12-30T02:00",
-      "wind_kn": 9.6,
-      "wind_deg": 266.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 25.0,
-      "temp_c": 3.1,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 7.6
-    },
-    {
-      "time": "2026-12-30T03:00",
-      "wind_kn": 9.4,
-      "wind_deg": 264.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 24.9,
-      "temp_c": 3.0,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 8.3
-    },
-    {
-      "time": "2026-12-30T04:00",
-      "wind_kn": 9.4,
-      "wind_deg": 262.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 24.9,
-      "temp_c": 2.7,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 9.7
-    },
-    {
-      "time": "2026-12-30T05:00",
-      "wind_kn": 9.8,
-      "wind_deg": 261.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 25.0,
-      "temp_c": 2.5,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 11.9
-    },
-    {
-      "time": "2026-12-30T06:00",
-      "wind_kn": 10.2,
-      "wind_deg": 260.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 25.1,
-      "temp_c": 2.4,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 14.1
-    },
-    {
-      "time": "2026-12-30T07:00",
-      "wind_kn": 10.6,
-      "wind_deg": 258.0,
-      "wind_compass": "WSW",
-      "wind_gust_kn": 25.2,
-      "temp_c": 2.4,
-      "rating": "BEDINGT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 16.4
-    },
-    {
-      "time": "2026-12-30T08:00",
-      "wind_kn": 10.8,
-      "wind_deg": 253.0,
-      "wind_compass": "WSW",
-      "wind_gust_kn": 25.3,
-      "temp_c": 2.6,
-      "rating": "BEDINGT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 18.4
-    },
-    {
-      "time": "2026-12-30T09:00",
-      "wind_kn": 11.1,
-      "wind_deg": 242.0,
-      "wind_compass": "WSW",
-      "wind_gust_kn": 25.6,
-      "temp_c": 3.1,
-      "rating": "BEDINGT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 20.2
-    },
-    {
-      "time": "2026-12-30T10:00",
-      "wind_kn": 11.1,
-      "wind_deg": 215.0,
-      "wind_compass": "SW",
-      "wind_gust_kn": 25.4,
-      "temp_c": 3.7,
-      "rating": "BEDINGT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 20.6
-    },
-    {
-      "time": "2026-12-30T11:00",
-      "wind_kn": 10.8,
-      "wind_deg": 194.0,
-      "wind_compass": "SSW",
-      "wind_gust_kn": 25.0,
-      "temp_c": 4.2,
-      "rating": "BEDINGT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 19.2
-    },
-    {
-      "time": "2026-12-30T12:00",
-      "wind_kn": 10.2,
-      "wind_deg": 9.0,
-      "wind_compass": "N",
-      "wind_gust_kn": 24.7,
-      "temp_c": 4.9,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 16.7
-    },
-    {
-      "time": "2026-12-30T13:00",
-      "wind_kn": 9.8,
-      "wind_deg": 6.0,
-      "wind_compass": "N",
-      "wind_gust_kn": 24.5,
-      "temp_c": 5.5,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 15.1
-    },
-    {
-      "time": "2026-12-30T14:00",
-      "wind_kn": 9.5,
-      "wind_deg": 6.0,
-      "wind_compass": "N",
-      "wind_gust_kn": 24.8,
-      "temp_c": 5.9,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 14.3
-    },
-    {
-      "time": "2026-12-30T15:00",
-      "wind_kn": 9.5,
-      "wind_deg": 4.0,
-      "wind_compass": "N",
-      "wind_gust_kn": 25.2,
-      "temp_c": 6.4,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 14.2
-    },
-    {
-      "time": "2026-12-30T16:00",
-      "wind_kn": 9.7,
-      "wind_deg": 3.0,
-      "wind_compass": "N",
-      "wind_gust_kn": 25.9,
-      "temp_c": 6.8,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 14.7
-    },
-    {
-      "time": "2026-12-30T17:00",
-      "wind_kn": 10.2,
-      "wind_deg": 1.0,
-      "wind_compass": "N",
-      "wind_gust_kn": 26.4,
-      "temp_c": 7.0,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 16.1
-    },
-    {
-      "time": "2026-12-30T18:00",
-      "wind_kn": 10.8,
-      "wind_deg": 0.0,
-      "wind_compass": "N",
-      "wind_gust_kn": 26.7,
-      "temp_c": 7.1,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 18.1
-    },
-    {
-      "time": "2026-12-30T19:00",
-      "wind_kn": 11.4,
-      "wind_deg": 357.0,
-      "wind_compass": "N",
-      "wind_gust_kn": 26.8,
-      "temp_c": 7.1,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 19.8
-    },
-    {
-      "time": "2026-12-30T20:00",
-      "wind_kn": 11.5,
-      "wind_deg": 352.0,
-      "wind_compass": "N",
-      "wind_gust_kn": 26.4,
-      "temp_c": 6.9,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 20.3
-    },
-    {
-      "time": "2026-12-30T21:00",
-      "wind_kn": 11.2,
-      "wind_deg": 346.0,
-      "wind_compass": "NNW",
-      "wind_gust_kn": 25.7,
-      "temp_c": 6.6,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 20.2
-    },
-    {
-      "time": "2026-12-30T22:00",
-      "wind_kn": 11.0,
-      "wind_deg": 334.0,
-      "wind_compass": "NNW",
-      "wind_gust_kn": 25.2,
-      "temp_c": 6.3,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 20.0
-    },
-    {
-      "time": "2026-12-30T23:00",
-      "wind_kn": 10.8,
-      "wind_deg": 322.0,
-      "wind_compass": "NW",
-      "wind_gust_kn": 25.0,
-      "temp_c": 6.1,
-      "rating": "PERFEKT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 19.7
-    },
-    {
-      "time": "2026-12-31T00:00",
-      "wind_kn": 10.6,
-      "wind_deg": 310.0,
-      "wind_compass": "NW",
-      "wind_gust_kn": 25.4,
-      "temp_c": 5.9,
-      "rating": "PERFEKT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 19.1
-    },
-    {
-      "time": "2026-12-31T01:00",
-      "wind_kn": 10.5,
-      "wind_deg": 300.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 25.8,
-      "temp_c": 5.8,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 18.6
-    },
-    {
-      "time": "2026-12-31T02:00",
-      "wind_kn": 10.8,
-      "wind_deg": 290.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 26.5,
-      "temp_c": 5.8,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 18.3
-    },
-    {
-      "time": "2026-12-31T03:00",
-      "wind_kn": 11.2,
-      "wind_deg": 283.0,
-      "wind_compass": "WNW",
-      "wind_gust_kn": 27.1,
-      "temp_c": 6.0,
-      "rating": "GUT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 17.8
-    },
-    {
-      "time": "2026-12-31T04:00",
-      "wind_kn": 11.7,
-      "wind_deg": 278.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 27.6,
-      "temp_c": 5.9,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 17.1
-    },
-    {
-      "time": "2026-12-31T05:00",
-      "wind_kn": 11.9,
-      "wind_deg": 276.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 27.9,
-      "temp_c": 5.8,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 16.0
-    },
-    {
-      "time": "2026-12-31T06:00",
-      "wind_kn": 12.0,
-      "wind_deg": 274.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 28.0,
-      "temp_c": 5.8,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 14.8
-    },
-    {
-      "time": "2026-12-31T07:00",
-      "wind_kn": 11.9,
       "wind_deg": 273.0,
       "wind_compass": "W",
-      "wind_gust_kn": 27.8,
-      "temp_c": 5.8,
+      "wind_gust_kn": 21.4,
+      "temp_c": 3.9,
       "rating": "OK",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 13.7
+      "spread_kn": 3.9
     },
     {
-      "time": "2026-12-31T08:00",
-      "wind_kn": 11.9,
-      "wind_deg": 272.0,
+      "time": "2026-12-29T03:00",
+      "wind_kn": 10.2,
+      "wind_deg": 274.0,
       "wind_compass": "W",
-      "wind_gust_kn": 27.2,
-      "temp_c": 6.1,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 13.1
-    },
-    {
-      "time": "2026-12-31T09:00",
-      "wind_kn": 11.7,
-      "wind_deg": 270.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 26.6,
-      "temp_c": 6.5,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 12.6
-    },
-    {
-      "time": "2026-12-31T10:00",
-      "wind_kn": 11.5,
-      "wind_deg": 268.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 25.9,
-      "temp_c": 7.0,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 12.3
-    },
-    {
-      "time": "2026-12-31T11:00",
-      "wind_kn": 11.3,
-      "wind_deg": 266.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 25.4,
-      "temp_c": 7.5,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 12.0
-    },
-    {
-      "time": "2026-12-31T12:00",
-      "wind_kn": 11.2,
-      "wind_deg": 263.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 25.2,
-      "temp_c": 8.0,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 11.6
-    },
-    {
-      "time": "2026-12-31T13:00",
-      "wind_kn": 11.2,
-      "wind_deg": 261.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 25.2,
-      "temp_c": 8.2,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 11.2
-    },
-    {
-      "time": "2026-12-31T14:00",
-      "wind_kn": 11.3,
-      "wind_deg": 260.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 25.0,
-      "temp_c": 8.1,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 10.3
-    },
-    {
-      "time": "2026-12-31T15:00",
-      "wind_kn": 11.6,
-      "wind_deg": 258.0,
-      "wind_compass": "WSW",
-      "wind_gust_kn": 24.9,
-      "temp_c": 7.7,
-      "rating": "BEDINGT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 9.2
-    },
-    {
-      "time": "2026-12-31T16:00",
-      "wind_kn": 11.9,
-      "wind_deg": 256.0,
-      "wind_compass": "WSW",
-      "wind_gust_kn": 24.8,
-      "temp_c": 7.2,
-      "rating": "BEDINGT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 7.9
-    },
-    {
-      "time": "2026-12-31T17:00",
-      "wind_kn": 11.9,
-      "wind_deg": 254.0,
-      "wind_compass": "WSW",
-      "wind_gust_kn": 24.6,
-      "temp_c": 6.8,
-      "rating": "BEDINGT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 6.2
-    },
-    {
-      "time": "2026-12-31T18:00",
-      "wind_kn": 11.8,
-      "wind_deg": 254.0,
-      "wind_compass": "WSW",
-      "wind_gust_kn": 24.6,
-      "temp_c": 6.5,
-      "rating": "BEDINGT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 4.6
-    },
-    {
-      "time": "2026-12-31T19:00",
-      "wind_kn": 11.7,
-      "wind_deg": 253.0,
-      "wind_compass": "WSW",
-      "wind_gust_kn": 24.4,
-      "temp_c": 6.2,
-      "rating": "BEDINGT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 3.7
-    },
-    {
-      "time": "2026-12-31T20:00",
-      "wind_kn": 11.7,
-      "wind_deg": 253.0,
-      "wind_compass": "WSW",
-      "wind_gust_kn": 24.2,
-      "temp_c": 5.9,
-      "rating": "BEDINGT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 3.8
-    },
-    {
-      "time": "2026-12-31T21:00",
-      "wind_kn": 11.7,
-      "wind_deg": 254.0,
-      "wind_compass": "WSW",
-      "wind_gust_kn": 24.1,
-      "temp_c": 5.7,
-      "rating": "BEDINGT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 4.6
-    },
-    {
-      "time": "2026-12-31T22:00",
-      "wind_kn": 11.4,
-      "wind_deg": 256.0,
-      "wind_compass": "WSW",
-      "wind_gust_kn": 24.1,
-      "temp_c": 5.5,
-      "rating": "BEDINGT",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 5.1
-    },
-    {
-      "time": "2026-12-31T23:00",
-      "wind_kn": 10.9,
-      "wind_deg": 260.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 24.3,
-      "temp_c": 5.4,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 5.1
-    },
-    {
-      "time": "2027-01-01T00:00",
-      "wind_kn": 10.3,
-      "wind_deg": 264.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 24.6,
-      "temp_c": 5.5,
+      "wind_gust_kn": 22.6,
+      "temp_c": 4.0,
       "rating": "OK",
       "sources": [
         "open-meteo-best_match",
@@ -4908,103 +3873,13 @@
       "spread_kn": 4.8
     },
     {
-      "time": "2027-01-01T01:00",
-      "wind_kn": 9.6,
-      "wind_deg": 268.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 24.3,
-      "temp_c": 5.4,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 4.1
-    },
-    {
-      "time": "2027-01-01T02:00",
-      "wind_kn": 8.5,
-      "wind_deg": 270.0,
+      "time": "2026-12-29T04:00",
+      "wind_kn": 10.7,
+      "wind_deg": 275.0,
       "wind_compass": "W",
       "wind_gust_kn": 23.4,
-      "temp_c": 5.1,
+      "temp_c": 4.0,
       "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 2.4
-    },
-    {
-      "time": "2027-01-01T03:00",
-      "wind_kn": 7.3,
-      "wind_deg": 271.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 21.8,
-      "temp_c": 4.9,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 0.5
-    },
-    {
-      "time": "2027-01-01T04:00",
-      "wind_kn": 6.3,
-      "wind_deg": 270.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 19.9,
-      "temp_c": 4.7,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 1.6
-    },
-    {
-      "time": "2027-01-01T05:00",
-      "wind_kn": 5.3,
-      "wind_deg": 269.0,
-      "wind_compass": "W",
-      "wind_gust_kn": 16.9,
-      "temp_c": 4.5,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 3.6
-    },
-    {
-      "time": "2027-01-01T06:00",
-      "wind_kn": 4.5,
-      "wind_deg": 256.0,
-      "wind_compass": "WSW",
-      "wind_gust_kn": 13.7,
-      "temp_c": 4.2,
-      "rating": "ZU SCHWACH",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 5.3
-    },
-    {
-      "time": "2027-01-01T07:00",
-      "wind_kn": 4.3,
-      "wind_deg": 224.0,
-      "wind_compass": "SW",
-      "wind_gust_kn": 12.3,
-      "temp_c": 4.2,
-      "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-gfs_seamless"
@@ -5013,11 +3888,1136 @@
       "spread_kn": 5.5
     },
     {
-      "time": "2027-01-01T08:00",
-      "wind_kn": 4.8,
+      "time": "2026-12-29T05:00",
+      "wind_kn": 10.8,
+      "wind_deg": 275.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 24.1,
+      "temp_c": 3.8,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 5.7
+    },
+    {
+      "time": "2026-12-29T06:00",
+      "wind_kn": 10.8,
+      "wind_deg": 275.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 24.5,
+      "temp_c": 3.8,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 5.6
+    },
+    {
+      "time": "2026-12-29T07:00",
+      "wind_kn": 10.8,
+      "wind_deg": 274.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 24.7,
+      "temp_c": 3.8,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 5.7
+    },
+    {
+      "time": "2026-12-29T08:00",
+      "wind_kn": 10.8,
+      "wind_deg": 274.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 24.8,
+      "temp_c": 4.0,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 6.3
+    },
+    {
+      "time": "2026-12-29T09:00",
+      "wind_kn": 10.9,
+      "wind_deg": 272.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 24.9,
+      "temp_c": 4.6,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 7.0
+    },
+    {
+      "time": "2026-12-29T10:00",
+      "wind_kn": 10.6,
+      "wind_deg": 272.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 24.8,
+      "temp_c": 5.2,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 7.2
+    },
+    {
+      "time": "2026-12-29T11:00",
+      "wind_kn": 10.1,
+      "wind_deg": 274.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 24.5,
+      "temp_c": 5.8,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 6.9
+    },
+    {
+      "time": "2026-12-29T12:00",
+      "wind_kn": 9.4,
+      "wind_deg": 277.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 23.9,
+      "temp_c": 6.4,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 6.1
+    },
+    {
+      "time": "2026-12-29T13:00",
+      "wind_kn": 9.2,
+      "wind_deg": 280.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 23.5,
+      "temp_c": 6.8,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 5.9
+    },
+    {
+      "time": "2026-12-29T14:00",
+      "wind_kn": 9.2,
+      "wind_deg": 282.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 23.2,
+      "temp_c": 6.8,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 6.0
+    },
+    {
+      "time": "2026-12-29T15:00",
+      "wind_kn": 9.4,
+      "wind_deg": 284.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 23.1,
+      "temp_c": 6.6,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 6.3
+    },
+    {
+      "time": "2026-12-29T16:00",
+      "wind_kn": 9.6,
+      "wind_deg": 284.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 22.9,
+      "temp_c": 6.3,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 6.2
+    },
+    {
+      "time": "2026-12-29T17:00",
+      "wind_kn": 9.6,
+      "wind_deg": 284.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 22.4,
+      "temp_c": 5.9,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 5.9
+    },
+    {
+      "time": "2026-12-29T18:00",
+      "wind_kn": 9.4,
+      "wind_deg": 282.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 22.3,
+      "temp_c": 5.4,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 5.8
+    },
+    {
+      "time": "2026-12-29T19:00",
+      "wind_kn": 9.2,
+      "wind_deg": 281.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 22.1,
+      "temp_c": 5.0,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 6.1
+    },
+    {
+      "time": "2026-12-29T20:00",
+      "wind_kn": 9.3,
+      "wind_deg": 278.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 22.0,
+      "temp_c": 4.7,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 7.4
+    },
+    {
+      "time": "2026-12-29T21:00",
+      "wind_kn": 9.1,
+      "wind_deg": 275.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 22.4,
+      "temp_c": 4.3,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 9.1
+    },
+    {
+      "time": "2026-12-29T22:00",
+      "wind_kn": 8.9,
+      "wind_deg": 268.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 22.6,
+      "temp_c": 4.1,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 10.5
+    },
+    {
+      "time": "2026-12-29T23:00",
+      "wind_kn": 8.5,
+      "wind_deg": 258.0,
+      "wind_compass": "WSW",
+      "wind_gust_kn": 22.9,
+      "temp_c": 3.8,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 11.4
+    },
+    {
+      "time": "2026-12-30T00:00",
+      "wind_kn": 8.1,
+      "wind_deg": 247.0,
+      "wind_compass": "WSW",
+      "wind_gust_kn": 23.0,
+      "temp_c": 3.5,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 11.2
+    },
+    {
+      "time": "2026-12-30T01:00",
+      "wind_kn": 8.0,
+      "wind_deg": 236.0,
+      "wind_compass": "SW",
+      "wind_gust_kn": 23.1,
+      "temp_c": 3.3,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 10.9
+    },
+    {
+      "time": "2026-12-30T02:00",
+      "wind_kn": 8.0,
+      "wind_deg": 228.0,
+      "wind_compass": "SW",
+      "wind_gust_kn": 23.0,
+      "temp_c": 3.1,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 10.8
+    },
+    {
+      "time": "2026-12-30T03:00",
+      "wind_kn": 8.1,
+      "wind_deg": 223.0,
+      "wind_compass": "SW",
+      "wind_gust_kn": 22.6,
+      "temp_c": 3.0,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 11.0
+    },
+    {
+      "time": "2026-12-30T04:00",
+      "wind_kn": 8.3,
+      "wind_deg": 217.0,
+      "wind_compass": "SW",
+      "wind_gust_kn": 22.1,
+      "temp_c": 2.7,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 11.9
+    },
+    {
+      "time": "2026-12-30T05:00",
+      "wind_kn": 8.9,
+      "wind_deg": 215.0,
+      "wind_compass": "SW",
+      "wind_gust_kn": 21.7,
+      "temp_c": 2.5,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 13.5
+    },
+    {
+      "time": "2026-12-30T06:00",
+      "wind_kn": 9.6,
+      "wind_deg": 211.0,
+      "wind_compass": "SSW",
+      "wind_gust_kn": 21.4,
+      "temp_c": 2.4,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 15.2
+    },
+    {
+      "time": "2026-12-30T07:00",
+      "wind_kn": 10.4,
+      "wind_deg": 207.0,
+      "wind_compass": "SSW",
+      "wind_gust_kn": 21.4,
+      "temp_c": 2.4,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 16.8
+    },
+    {
+      "time": "2026-12-30T08:00",
+      "wind_kn": 11.1,
+      "wind_deg": 202.0,
+      "wind_compass": "SSW",
+      "wind_gust_kn": 21.7,
+      "temp_c": 2.6,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 17.9
+    },
+    {
+      "time": "2026-12-30T09:00",
+      "wind_kn": 11.8,
+      "wind_deg": 196.0,
+      "wind_compass": "SSW",
+      "wind_gust_kn": 22.0,
+      "temp_c": 3.1,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 18.9
+    },
+    {
+      "time": "2026-12-30T10:00",
+      "wind_kn": 11.9,
+      "wind_deg": 193.0,
+      "wind_compass": "SSW",
+      "wind_gust_kn": 22.2,
+      "temp_c": 3.7,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 18.9
+    },
+    {
+      "time": "2026-12-30T11:00",
+      "wind_kn": 11.5,
+      "wind_deg": 10.0,
+      "wind_compass": "N",
+      "wind_gust_kn": 22.2,
+      "temp_c": 4.2,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 17.7
+    },
+    {
+      "time": "2026-12-30T12:00",
+      "wind_kn": 10.6,
+      "wind_deg": 8.0,
+      "wind_compass": "N",
+      "wind_gust_kn": 22.4,
+      "temp_c": 4.9,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 16.1
+    },
+    {
+      "time": "2026-12-30T13:00",
+      "wind_kn": 9.7,
+      "wind_deg": 6.0,
+      "wind_compass": "N",
+      "wind_gust_kn": 22.8,
+      "temp_c": 5.5,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 15.3
+    },
+    {
+      "time": "2026-12-30T14:00",
+      "wind_kn": 8.8,
+      "wind_deg": 3.0,
+      "wind_compass": "N",
+      "wind_gust_kn": 23.8,
+      "temp_c": 5.9,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 15.8
+    },
+    {
+      "time": "2026-12-30T15:00",
+      "wind_kn": 8.7,
+      "wind_deg": 284.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 25.4,
+      "temp_c": 6.4,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 15.8
+    },
+    {
+      "time": "2026-12-30T16:00",
+      "wind_kn": 9.8,
+      "wind_deg": 280.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 27.0,
+      "temp_c": 6.8,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 14.3
+    },
+    {
+      "time": "2026-12-30T17:00",
+      "wind_kn": 11.5,
+      "wind_deg": 279.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 28.6,
+      "temp_c": 7.0,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 13.4
+    },
+    {
+      "time": "2026-12-30T18:00",
+      "wind_kn": 13.1,
+      "wind_deg": 278.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 29.9,
+      "temp_c": 7.1,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 13.6
+    },
+    {
+      "time": "2026-12-30T19:00",
+      "wind_kn": 14.4,
+      "wind_deg": 278.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 30.8,
+      "temp_c": 7.1,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 13.9
+    },
+    {
+      "time": "2026-12-30T20:00",
+      "wind_kn": 14.7,
+      "wind_deg": 278.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 30.9,
+      "temp_c": 6.9,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 13.9
+    },
+    {
+      "time": "2026-12-30T21:00",
+      "wind_kn": 14.4,
+      "wind_deg": 277.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 30.6,
+      "temp_c": 6.6,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 13.7
+    },
+    {
+      "time": "2026-12-30T22:00",
+      "wind_kn": 14.1,
+      "wind_deg": 278.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 30.4,
+      "temp_c": 6.3,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 13.9
+    },
+    {
+      "time": "2026-12-30T23:00",
+      "wind_kn": 13.6,
+      "wind_deg": 278.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 30.5,
+      "temp_c": 6.1,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 14.1
+    },
+    {
+      "time": "2026-12-31T00:00",
+      "wind_kn": 13.1,
+      "wind_deg": 280.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 30.9,
+      "temp_c": 5.9,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 14.1
+    },
+    {
+      "time": "2026-12-31T01:00",
+      "wind_kn": 12.7,
+      "wind_deg": 282.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 31.1,
+      "temp_c": 5.8,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 14.3
+    },
+    {
+      "time": "2026-12-31T02:00",
+      "wind_kn": 12.5,
+      "wind_deg": 282.0,
+      "wind_compass": "WNW",
+      "wind_gust_kn": 31.1,
+      "temp_c": 5.8,
+      "rating": "GUT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 14.7
+    },
+    {
+      "time": "2026-12-31T03:00",
+      "wind_kn": 12.6,
+      "wind_deg": 280.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 30.9,
+      "temp_c": 6.0,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 15.1
+    },
+    {
+      "time": "2026-12-31T04:00",
+      "wind_kn": 12.5,
+      "wind_deg": 278.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 30.4,
+      "temp_c": 5.9,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 15.4
+    },
+    {
+      "time": "2026-12-31T05:00",
+      "wind_kn": 12.2,
+      "wind_deg": 276.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 29.6,
+      "temp_c": 5.8,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 15.3
+    },
+    {
+      "time": "2026-12-31T06:00",
+      "wind_kn": 11.8,
+      "wind_deg": 274.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 28.7,
+      "temp_c": 5.8,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 15.2
+    },
+    {
+      "time": "2026-12-31T07:00",
+      "wind_kn": 11.2,
+      "wind_deg": 270.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 27.7,
+      "temp_c": 5.8,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 15.1
+    },
+    {
+      "time": "2026-12-31T08:00",
+      "wind_kn": 10.8,
+      "wind_deg": 264.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 26.6,
+      "temp_c": 6.1,
+      "rating": "OK",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 15.5
+    },
+    {
+      "time": "2026-12-31T09:00",
+      "wind_kn": 10.1,
+      "wind_deg": 252.0,
+      "wind_compass": "WSW",
+      "wind_gust_kn": 25.4,
+      "temp_c": 6.5,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 15.8
+    },
+    {
+      "time": "2026-12-31T10:00",
+      "wind_kn": 9.9,
+      "wind_deg": 234.0,
+      "wind_compass": "SW",
+      "wind_gust_kn": 24.3,
+      "temp_c": 7.0,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 15.4
+    },
+    {
+      "time": "2026-12-31T11:00",
+      "wind_kn": 10.2,
+      "wind_deg": 219.0,
+      "wind_compass": "SW",
+      "wind_gust_kn": 23.6,
+      "temp_c": 7.5,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 14.3
+    },
+    {
+      "time": "2026-12-31T12:00",
+      "wind_kn": 10.5,
+      "wind_deg": 213.0,
+      "wind_compass": "SSW",
+      "wind_gust_kn": 23.1,
+      "temp_c": 8.0,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 13.0
+    },
+    {
+      "time": "2026-12-31T13:00",
+      "wind_kn": 10.9,
+      "wind_deg": 210.0,
+      "wind_compass": "SSW",
+      "wind_gust_kn": 22.9,
+      "temp_c": 8.2,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 11.9
+    },
+    {
+      "time": "2026-12-31T14:00",
+      "wind_kn": 11.1,
+      "wind_deg": 211.0,
+      "wind_compass": "SSW",
+      "wind_gust_kn": 22.6,
+      "temp_c": 8.1,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 10.9
+    },
+    {
+      "time": "2026-12-31T15:00",
+      "wind_kn": 11.2,
+      "wind_deg": 212.0,
+      "wind_compass": "SSW",
+      "wind_gust_kn": 22.5,
+      "temp_c": 7.7,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 9.9
+    },
+    {
+      "time": "2026-12-31T16:00",
+      "wind_kn": 11.4,
+      "wind_deg": 214.0,
+      "wind_compass": "SW",
+      "wind_gust_kn": 22.5,
+      "temp_c": 7.2,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 8.9
+    },
+    {
+      "time": "2026-12-31T17:00",
+      "wind_kn": 11.2,
+      "wind_deg": 214.0,
+      "wind_compass": "SW",
+      "wind_gust_kn": 22.4,
+      "temp_c": 6.8,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 7.5
+    },
+    {
+      "time": "2026-12-31T18:00",
+      "wind_kn": 11.1,
+      "wind_deg": 215.0,
+      "wind_compass": "SW",
+      "wind_gust_kn": 22.4,
+      "temp_c": 6.5,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 6.1
+    },
+    {
+      "time": "2026-12-31T19:00",
+      "wind_kn": 10.8,
+      "wind_deg": 215.0,
+      "wind_compass": "SW",
+      "wind_gust_kn": 22.2,
+      "temp_c": 6.2,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 5.3
+    },
+    {
+      "time": "2026-12-31T20:00",
+      "wind_kn": 10.9,
+      "wind_deg": 212.0,
+      "wind_compass": "SSW",
+      "wind_gust_kn": 21.9,
+      "temp_c": 5.9,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 5.4
+    },
+    {
+      "time": "2026-12-31T21:00",
+      "wind_kn": 11.1,
+      "wind_deg": 209.0,
+      "wind_compass": "SSW",
+      "wind_gust_kn": 21.4,
+      "temp_c": 5.7,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 5.9
+    },
+    {
+      "time": "2026-12-31T22:00",
+      "wind_kn": 11.1,
+      "wind_deg": 206.0,
+      "wind_compass": "SSW",
+      "wind_gust_kn": 20.9,
+      "temp_c": 5.5,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 5.9
+    },
+    {
+      "time": "2026-12-31T23:00",
+      "wind_kn": 10.7,
+      "wind_deg": 203.0,
+      "wind_compass": "SSW",
+      "wind_gust_kn": 20.7,
+      "temp_c": 5.4,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 5.7
+    },
+    {
+      "time": "2027-01-01T00:00",
+      "wind_kn": 10.1,
+      "wind_deg": 202.0,
+      "wind_compass": "SSW",
+      "wind_gust_kn": 20.6,
+      "temp_c": 5.5,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 5.2
+    },
+    {
+      "time": "2027-01-01T01:00",
+      "wind_kn": 9.2,
+      "wind_deg": 201.0,
+      "wind_compass": "SSW",
+      "wind_gust_kn": 20.2,
+      "temp_c": 5.4,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 4.9
+    },
+    {
+      "time": "2027-01-01T02:00",
+      "wind_kn": 7.5,
       "wind_deg": 200.0,
       "wind_compass": "SSW",
-      "wind_gust_kn": 14.1,
+      "wind_gust_kn": 19.4,
+      "temp_c": 5.1,
+      "rating": "BEDINGT",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 4.4
+    },
+    {
+      "time": "2027-01-01T03:00",
+      "wind_kn": 5.3,
+      "wind_deg": 200.0,
+      "wind_compass": "SSW",
+      "wind_gust_kn": 18.3,
+      "temp_c": 4.9,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 4.6
+    },
+    {
+      "time": "2027-01-01T04:00",
+      "wind_kn": 3.1,
+      "wind_deg": 214.0,
+      "wind_compass": "SW",
+      "wind_gust_kn": 16.9,
+      "temp_c": 4.7,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 4.8
+    },
+    {
+      "time": "2027-01-01T05:00",
+      "wind_kn": 2.8,
+      "wind_deg": 270.0,
+      "wind_compass": "W",
+      "wind_gust_kn": 14.5,
+      "temp_c": 4.5,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 1.5
+    },
+    {
+      "time": "2027-01-01T06:00",
+      "wind_kn": 2.9,
+      "wind_deg": 258.0,
+      "wind_compass": "WSW",
+      "wind_gust_kn": 11.5,
+      "temp_c": 4.2,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 2.2
+    },
+    {
+      "time": "2027-01-01T07:00",
+      "wind_kn": 3.3,
+      "wind_deg": 226.0,
+      "wind_compass": "SW",
+      "wind_gust_kn": 10.1,
+      "temp_c": 4.2,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 3.5
+    },
+    {
+      "time": "2027-01-01T08:00",
+      "wind_kn": 3.8,
+      "wind_deg": 202.0,
+      "wind_compass": "SSW",
+      "wind_gust_kn": 11.4,
       "temp_c": 4.4,
       "rating": "ZU SCHWACH",
       "sources": [
@@ -5025,14 +5025,14 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 4.5
+      "spread_kn": 2.5
     },
     {
       "time": "2027-01-01T09:00",
-      "wind_kn": 5.6,
+      "wind_kn": 4.2,
       "wind_deg": 190.0,
       "wind_compass": "S",
-      "wind_gust_kn": 17.7,
+      "wind_gust_kn": 14.1,
       "temp_c": 4.8,
       "rating": "ZU SCHWACH",
       "sources": [
@@ -5040,119 +5040,119 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 3.0
+      "spread_kn": 0.1
     },
     {
       "time": "2027-01-01T10:00",
-      "wind_kn": 6.3,
-      "wind_deg": 188.0,
+      "wind_kn": 4.2,
+      "wind_deg": 186.0,
       "wind_compass": "S",
-      "wind_gust_kn": 21.1,
+      "wind_gust_kn": 16.4,
       "temp_c": 5.4,
-      "rating": "OK",
+      "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 1.6
+      "spread_kn": 2.7
     },
     {
       "time": "2027-01-01T11:00",
-      "wind_kn": 6.9,
-      "wind_deg": 190.0,
+      "wind_kn": 4.2,
+      "wind_deg": 178.0,
       "wind_compass": "S",
-      "wind_gust_kn": 23.8,
+      "wind_gust_kn": 18.0,
       "temp_c": 6.2,
-      "rating": "OK",
+      "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 0.3
+      "spread_kn": 5.1
     },
     {
       "time": "2027-01-01T12:00",
-      "wind_kn": 7.8,
-      "wind_deg": 193.0,
-      "wind_compass": "SSW",
-      "wind_gust_kn": 26.4,
+      "wind_kn": 5.0,
+      "wind_deg": 158.0,
+      "wind_compass": "SSO",
+      "wind_gust_kn": 19.8,
       "temp_c": 7.0,
-      "rating": "BEDINGT",
+      "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 1.1
+      "spread_kn": 6.7
     },
     {
       "time": "2027-01-01T13:00",
-      "wind_kn": 8.4,
-      "wind_deg": 195.0,
-      "wind_compass": "SSW",
-      "wind_gust_kn": 27.9,
+      "wind_kn": 5.9,
+      "wind_deg": 152.0,
+      "wind_compass": "SSO",
+      "wind_gust_kn": 20.7,
       "temp_c": 7.6,
-      "rating": "BEDINGT",
+      "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 2.4
+      "spread_kn": 7.4
     },
     {
       "time": "2027-01-01T14:00",
-      "wind_kn": 8.8,
-      "wind_deg": 195.0,
-      "wind_compass": "SSW",
-      "wind_gust_kn": 28.5,
+      "wind_kn": 6.6,
+      "wind_deg": 156.0,
+      "wind_compass": "SSO",
+      "wind_gust_kn": 20.9,
       "temp_c": 7.6,
-      "rating": "BEDINGT",
+      "rating": "GUT",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 3.2
+      "spread_kn": 7.6
     },
     {
       "time": "2027-01-01T15:00",
-      "wind_kn": 8.9,
-      "wind_deg": 193.0,
-      "wind_compass": "SSW",
-      "wind_gust_kn": 28.2,
+      "wind_kn": 7.0,
+      "wind_deg": 161.0,
+      "wind_compass": "SSO",
+      "wind_gust_kn": 20.4,
       "temp_c": 7.3,
-      "rating": "BEDINGT",
+      "rating": "GUT",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 3.3
+      "spread_kn": 7.1
     },
     {
       "time": "2027-01-01T16:00",
-      "wind_kn": 8.9,
-      "wind_deg": 192.0,
-      "wind_compass": "SSW",
-      "wind_gust_kn": 27.6,
+      "wind_kn": 7.3,
+      "wind_deg": 166.0,
+      "wind_compass": "SSO",
+      "wind_gust_kn": 19.8,
       "temp_c": 7.0,
-      "rating": "BEDINGT",
+      "rating": "GUT",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 2.8
+      "spread_kn": 6.0
     },
     {
       "time": "2027-01-01T17:00",
-      "wind_kn": 8.3,
-      "wind_deg": 189.0,
+      "wind_kn": 7.1,
+      "wind_deg": 170.0,
       "wind_compass": "S",
-      "wind_gust_kn": 26.5,
+      "wind_gust_kn": 18.6,
       "temp_c": 6.7,
       "rating": "OK",
       "sources": [
@@ -5160,30 +5160,15 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 1.7
+      "spread_kn": 4.2
     },
     {
       "time": "2027-01-01T18:00",
-      "wind_kn": 7.6,
-      "wind_deg": 186.0,
+      "wind_kn": 6.5,
+      "wind_deg": 171.0,
       "wind_compass": "S",
-      "wind_gust_kn": 24.9,
+      "wind_gust_kn": 17.2,
       "temp_c": 6.2,
-      "rating": "OK",
-      "sources": [
-        "open-meteo-best_match",
-        "open-meteo-gfs_seamless"
-      ],
-      "model_count": 2,
-      "spread_kn": 0.3
-    },
-    {
-      "time": "2027-01-01T19:00",
-      "wind_kn": 6.7,
-      "wind_deg": 184.0,
-      "wind_compass": "S",
-      "wind_gust_kn": 22.9,
-      "temp_c": 5.8,
       "rating": "OK",
       "sources": [
         "open-meteo-best_match",
@@ -5193,26 +5178,41 @@
       "spread_kn": 1.9
     },
     {
-      "time": "2027-01-01T20:00",
-      "wind_kn": 6.0,
-      "wind_deg": 186.0,
+      "time": "2027-01-01T19:00",
+      "wind_kn": 5.7,
+      "wind_deg": 171.0,
       "wind_compass": "S",
-      "wind_gust_kn": 20.5,
-      "temp_c": 5.5,
-      "rating": "OK",
+      "wind_gust_kn": 15.6,
+      "temp_c": 5.8,
+      "rating": "ZU SCHWACH",
       "sources": [
         "open-meteo-best_match",
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 2.9
+      "spread_kn": 0.0
+    },
+    {
+      "time": "2027-01-01T20:00",
+      "wind_kn": 5.0,
+      "wind_deg": 171.0,
+      "wind_compass": "S",
+      "wind_gust_kn": 13.6,
+      "temp_c": 5.5,
+      "rating": "ZU SCHWACH",
+      "sources": [
+        "open-meteo-best_match",
+        "open-meteo-gfs_seamless"
+      ],
+      "model_count": 2,
+      "spread_kn": 0.9
     },
     {
       "time": "2027-01-01T21:00",
-      "wind_kn": 5.2,
-      "wind_deg": 191.0,
+      "wind_kn": 3.9,
+      "wind_deg": 172.0,
       "wind_compass": "S",
-      "wind_gust_kn": 17.6,
+      "wind_gust_kn": 11.6,
       "temp_c": 4.9,
       "rating": "ZU SCHWACH",
       "sources": [
@@ -5220,14 +5220,14 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 3.7
+      "spread_kn": 1.2
     },
     {
       "time": "2027-01-01T22:00",
-      "wind_kn": 4.4,
-      "wind_deg": 197.0,
-      "wind_compass": "SSW",
-      "wind_gust_kn": 14.9,
+      "wind_kn": 2.8,
+      "wind_deg": 170.0,
+      "wind_compass": "S",
+      "wind_gust_kn": 9.8,
       "temp_c": 4.6,
       "rating": "ZU SCHWACH",
       "sources": [
@@ -5235,14 +5235,14 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 4.3
+      "spread_kn": 1.1
     },
     {
       "time": "2027-01-01T23:00",
-      "wind_kn": 4.0,
-      "wind_deg": 200.0,
-      "wind_compass": "SSW",
-      "wind_gust_kn": 13.0,
+      "wind_kn": 2.1,
+      "wind_deg": 162.0,
+      "wind_compass": "SSO",
+      "wind_gust_kn": 8.7,
       "temp_c": 4.2,
       "rating": "ZU SCHWACH",
       "sources": [
@@ -5250,7 +5250,7 @@
         "open-meteo-gfs_seamless"
       ],
       "model_count": 2,
-      "spread_kn": 4.5
+      "spread_kn": 0.8
     }
   ],
   "daily": [
@@ -5259,7 +5259,7 @@
       "wind_kn_avg": 8.0,
       "wind_kn_max": 15.6,
       "temp_max": 12.9,
-      "temp_min": 6.6,
+      "temp_min": 6.3,
       "morning_10_12": {
         "wind_kn": 10.0,
         "wind_compass": "S",
@@ -5277,107 +5277,107 @@
     },
     {
       "date": "2026-12-20",
-      "wind_kn_avg": 7.2,
-      "wind_kn_max": 13.9,
-      "temp_max": 13.9,
-      "temp_min": 3.9,
+      "wind_kn_avg": 7.0,
+      "wind_kn_max": 13.1,
+      "temp_max": 13.8,
+      "temp_min": 3.4,
       "morning_10_12": {
-        "wind_kn": 11.4,
+        "wind_kn": 11.7,
         "wind_compass": "SSO",
-        "wind_deg": 160.0,
+        "wind_deg": 162.0,
         "rating": "GUT",
-        "spread_kn": 1.1
+        "spread_kn": 2.8
       },
       "afternoon_14_16": {
-        "wind_kn": 12.8,
+        "wind_kn": 12.1,
         "wind_compass": "S",
         "wind_deg": 169.0,
         "rating": "OK",
-        "spread_kn": 2.2
+        "spread_kn": 1.0
       }
     },
     {
       "date": "2026-12-21",
       "wind_kn_avg": 3.9,
-      "wind_kn_max": 5.4,
-      "temp_max": 8.8,
-      "temp_min": 6.6,
+      "wind_kn_max": 5.7,
+      "temp_max": 8.9,
+      "temp_min": 7.0,
       "morning_10_12": {
-        "wind_kn": 4.8,
-        "wind_compass": "WNW",
-        "wind_deg": 282.0,
+        "wind_kn": 5.2,
+        "wind_compass": "W",
+        "wind_deg": 280.0,
         "rating": "ZU SCHWACH",
-        "spread_kn": 0.6
-      },
-      "afternoon_14_16": {
-        "wind_kn": 4.7,
-        "wind_compass": "WNW",
-        "wind_deg": 294.0,
-        "rating": "ZU SCHWACH",
-        "spread_kn": 0.8
-      }
-    },
-    {
-      "date": "2026-12-22",
-      "wind_kn_avg": 4.8,
-      "wind_kn_max": 7.1,
-      "temp_max": 8.2,
-      "temp_min": 4.1,
-      "morning_10_12": {
-        "wind_kn": 5.0,
-        "wind_compass": "WNW",
-        "wind_deg": 288.0,
-        "rating": "ZU SCHWACH",
-        "spread_kn": 0.5
+        "spread_kn": 1.1
       },
       "afternoon_14_16": {
         "wind_kn": 3.9,
         "wind_compass": "WNW",
-        "wind_deg": 294.0,
+        "wind_deg": 292.0,
         "rating": "ZU SCHWACH",
-        "spread_kn": 1.0
+        "spread_kn": 0.0
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "wind_kn_avg": 2.0,
+      "wind_kn_max": 5.8,
+      "temp_max": 9.0,
+      "temp_min": 5.5,
+      "morning_10_12": {
+        "wind_kn": 1.1,
+        "wind_compass": "W",
+        "wind_deg": 279.0,
+        "rating": "ZU SCHWACH",
+        "spread_kn": 0.3
+      },
+      "afternoon_14_16": {
+        "wind_kn": 1.9,
+        "wind_compass": "ONO",
+        "wind_deg": 66.0,
+        "rating": "ZU SCHWACH",
+        "spread_kn": 0.2
       }
     },
     {
       "date": "2026-12-23",
-      "wind_kn_avg": 4.7,
-      "wind_kn_max": 5.0,
-      "temp_max": 6.8,
-      "temp_min": 2.7,
+      "wind_kn_avg": 6.8,
+      "wind_kn_max": 8.4,
+      "temp_max": 7.2,
+      "temp_min": 4.6,
       "morning_10_12": {
-        "wind_kn": 4.7,
-        "wind_compass": "WNW",
-        "wind_deg": 292.0,
-        "rating": "ZU SCHWACH",
-        "spread_kn": 0.0
+        "wind_kn": 8.4,
+        "wind_compass": "W",
+        "wind_deg": 278.0,
+        "rating": "OK",
+        "spread_kn": 0.1
       },
       "afternoon_14_16": {
-        "wind_kn": 4.7,
-        "wind_compass": "NW",
-        "wind_deg": 304.0,
-        "rating": "ZU SCHWACH",
+        "wind_kn": 7.0,
+        "wind_compass": "W",
+        "wind_deg": 281.0,
+        "rating": "OK",
         "spread_kn": 0.1
       }
     },
     {
       "date": "2026-12-24",
-      "wind_kn_avg": 3.5,
-      "wind_kn_max": 5.9,
-      "temp_max": 10.4,
+      "wind_kn_avg": 8.2,
+      "wind_kn_max": 12.4,
+      "temp_max": 11.2,
       "temp_min": 3.6,
       "morning_10_12": {
-        "wind_kn": 5.6,
+        "wind_kn": 9.8,
         "wind_compass": "W",
-        "wind_deg": 260.0,
-        "rating": "ZU SCHWACH",
-        "spread_kn": 0.2
+        "wind_deg": 262.0,
+        "rating": "OK",
+        "spread_kn": 0.5
       },
       "afternoon_14_16": {
-        "wind_kn": 3.6,
-        "wind_compass": "WSW",
-        "wind_deg": 237.0,
-        "rating": "ZU SCHWACH",
-        "spread_kn": 1.7
+        "wind_kn": 11.9,
+        "wind_compass": "W",
+        "wind_deg": 278.0,
+        "rating": "OK",
+        "spread_kn": 0.6
       }
     },
     {
@@ -5404,7 +5404,7 @@
     {
       "date": "2026-12-26",
       "wind_kn_avg": 1.9,
-      "wind_kn_max": 3.2,
+      "wind_kn_max": 3.1,
       "temp_max": 10.4,
       "temp_min": 2.0,
       "morning_10_12": {
@@ -5424,128 +5424,128 @@
     },
     {
       "date": "2026-12-27",
-      "wind_kn_avg": 6.8,
-      "wind_kn_max": 11.4,
+      "wind_kn_avg": 6.1,
+      "wind_kn_max": 9.9,
       "temp_max": 9.4,
       "temp_min": 2.0,
       "morning_10_12": {
-        "wind_kn": 6.6,
+        "wind_kn": 5.2,
         "wind_compass": "SW",
-        "wind_deg": 215.0,
-        "rating": "BEDINGT",
-        "spread_kn": 0.0
+        "wind_deg": 218.0,
+        "rating": "ZU SCHWACH",
+        "spread_kn": 0.9
       },
       "afternoon_14_16": {
-        "wind_kn": 9.7,
-        "wind_compass": "W",
-        "wind_deg": 280.0,
-        "rating": "OK",
-        "spread_kn": 1.5
+        "wind_kn": 6.7,
+        "wind_compass": "WNW",
+        "wind_deg": 290.0,
+        "rating": "GUT",
+        "spread_kn": 1.6
       }
     },
     {
       "date": "2026-12-28",
-      "wind_kn_avg": 10.7,
-      "wind_kn_max": 11.9,
+      "wind_kn_avg": 8.5,
+      "wind_kn_max": 10.9,
       "temp_max": 6.3,
       "temp_min": 3.9,
       "morning_10_12": {
-        "wind_kn": 11.0,
+        "wind_kn": 8.9,
         "wind_compass": "WNW",
-        "wind_deg": 293.0,
+        "wind_deg": 299.0,
         "rating": "GUT",
-        "spread_kn": 0.2
+        "spread_kn": 0.1
       },
       "afternoon_14_16": {
-        "wind_kn": 10.1,
+        "wind_kn": 8.2,
         "wind_compass": "WNW",
-        "wind_deg": 290.0,
+        "wind_deg": 296.0,
         "rating": "GUT",
         "spread_kn": 0.1
       }
     },
     {
       "date": "2026-12-29",
-      "wind_kn_avg": 11.1,
-      "wind_kn_max": 12.7,
+      "wind_kn_avg": 9.5,
+      "wind_kn_max": 10.9,
       "temp_max": 6.8,
       "temp_min": 3.8,
       "morning_10_12": {
-        "wind_kn": 12.6,
+        "wind_kn": 10.3,
         "wind_compass": "W",
         "wind_deg": 273.0,
         "rating": "OK",
-        "spread_kn": 0.1
+        "spread_kn": 0.5
       },
       "afternoon_14_16": {
-        "wind_kn": 11.9,
+        "wind_kn": 9.3,
         "wind_compass": "WNW",
-        "wind_deg": 284.0,
+        "wind_deg": 283.0,
         "rating": "GUT",
-        "spread_kn": 0.3
+        "spread_kn": 0.2
       }
     },
     {
       "date": "2026-12-30",
-      "wind_kn_avg": 10.2,
-      "wind_kn_max": 11.5,
+      "wind_kn_avg": 10.5,
+      "wind_kn_max": 14.7,
       "temp_max": 7.1,
       "temp_min": 2.4,
       "morning_10_12": {
-        "wind_kn": 10.9,
-        "wind_compass": "SSW",
-        "wind_deg": 204.0,
-        "rating": "BEDINGT",
-        "spread_kn": 0.3
+        "wind_kn": 11.7,
+        "wind_compass": "WNW",
+        "wind_deg": 281.0,
+        "rating": "GUT",
+        "spread_kn": 0.4
       },
       "afternoon_14_16": {
-        "wind_kn": 9.5,
-        "wind_compass": "N",
-        "wind_deg": 5.0,
-        "rating": "OK",
-        "spread_kn": 0.0
+        "wind_kn": 8.8,
+        "wind_compass": "NW",
+        "wind_deg": 324.0,
+        "rating": "PERFEKT",
+        "spread_kn": 0.1
       }
     },
     {
       "date": "2026-12-31",
-      "wind_kn_avg": 11.6,
-      "wind_kn_max": 12.0,
+      "wind_kn_avg": 11.1,
+      "wind_kn_max": 13.1,
       "temp_max": 8.2,
       "temp_min": 5.4,
       "morning_10_12": {
-        "wind_kn": 11.4,
-        "wind_compass": "W",
-        "wind_deg": 267.0,
-        "rating": "OK",
-        "spread_kn": 0.2
+        "wind_kn": 10.1,
+        "wind_compass": "SW",
+        "wind_deg": 226.0,
+        "rating": "BEDINGT",
+        "spread_kn": 0.3
       },
       "afternoon_14_16": {
-        "wind_kn": 11.4,
-        "wind_compass": "W",
-        "wind_deg": 259.0,
-        "rating": "OK",
-        "spread_kn": 0.3
+        "wind_kn": 11.1,
+        "wind_compass": "SSW",
+        "wind_deg": 211.0,
+        "rating": "BEDINGT",
+        "spread_kn": 0.1
       }
     },
     {
       "date": "2027-01-01",
-      "wind_kn_avg": 6.8,
-      "wind_kn_max": 10.3,
+      "wind_kn_avg": 5.0,
+      "wind_kn_max": 10.1,
       "temp_max": 7.6,
       "temp_min": 4.2,
       "morning_10_12": {
-        "wind_kn": 6.6,
+        "wind_kn": 4.2,
         "wind_compass": "S",
-        "wind_deg": 189.0,
-        "rating": "OK",
-        "spread_kn": 0.6
+        "wind_deg": 182.0,
+        "rating": "ZU SCHWACH",
+        "spread_kn": 0.0
       },
       "afternoon_14_16": {
-        "wind_kn": 8.9,
-        "wind_compass": "SSW",
-        "wind_deg": 194.0,
-        "rating": "BEDINGT",
-        "spread_kn": 0.1
+        "wind_kn": 6.8,
+        "wind_compass": "SSO",
+        "wind_deg": 158.0,
+        "rating": "GUT",
+        "spread_kn": 0.4
       }
     }
   ],
